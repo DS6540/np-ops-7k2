@@ -410,7 +410,7 @@ body.idle{cursor:none}
 <div class="foot">
   <div class="g" id="guard"><i class="led amber" id="gled"></i><span id="gtxt">SCREEN GUARD: ARMING</span></div>
   <div class="tick"><div id="tick"></div></div>
-  <div class="up">BUILD 08 DEC 06:34 &nbsp;|&nbsp; SHIFT <span id="up">00:00:00</span> &nbsp;|&nbsp; F = FULLSCREEN</div>
+  <div class="up">BUILD <span id="build"></span> &nbsp;|&nbsp; SHIFT <span id="up">00:00:00</span> &nbsp;|&nbsp; F = FULLSCREEN</div>
 </div>
 
 </div>
@@ -684,13 +684,17 @@ document.querySelectorAll('.col').forEach((col,ci)=>{
   show(0);
 });
 
-/* auto-refresh: reload the page when a new version is deployed */
-let base=null;
+/* auto-refresh: if the server has a different BUILD than this page, reload with a fresh copy */
+const BUILD="08 DEC 06:37";
+$('build').textContent = BUILD;
 async function chkNew(){
-  try{ const r=await fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'}); if(!r.ok) return;
-       const t=await r.text(); if(base===null) base=t; else if(t!==base) location.reload(); }catch(e){}
+  try{
+    const r=await fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'}); if(!r.ok) return;
+    const m=(await r.text()).match(/const BUILD="([^"]+)"/);
+    if(m && m[1]!==BUILD) location.replace(location.pathname+'?r='+Date.now());
+  }catch(e){}
 }
-chkNew(); setInterval(chkNew,120000);
+setTimeout(chkNew,15000); setInterval(chkNew,120000);
 
 /* fullscreen + hide idle cursor */
 function fs(){ if(!document.fullscreenElement) document.documentElement.requestFullscreen&&document.documentElement.requestFullscreen(); else document.exitFullscreen(); }
