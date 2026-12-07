@@ -432,15 +432,12 @@ const CFG = {
       obs:[["Say sorry when it goes wrong",5],["Keep hands to yourself",5],["Use an inside voice",4],["Use kind words and good manners",4],["Share toys with siblings",4]] }
   ],
   calls: [
-    { kid:"Brodonahue", n:"1 of 5", subj:"Listening to parents", len:"4 min", out:"Promised to improve" },
-    { kid:"Brodonahue", n:"2 of 5", subj:"Playing nicely with siblings", len:"3 min", out:"Warning noted" },
-    { kid:"Brodonahue", n:"3 of 5", subj:"General good behaviour", len:"5 min", out:"Elf follow-up assigned" },
-    { kid:"Ninjitsu", n:"1 of 2", subj:"Fighting with brothers", len:"4 min", out:"Sorry said, mood unchanged" },
-    { kid:"Nuggie", n:"1 of 2", subj:"Fighting with siblings", len:"3 min", out:"Warning noted" },
-    { kid:"Brodonahue", n:"4 of 5", subj:"Fighting at dinner", len:"4 min", out:"Final warning" },
-    { kid:"Ninjitsu", n:"2 of 2", subj:"Not listening to parents", len:"5 min", out:"Santa not impressed" },
-    { kid:"Nuggie", n:"2 of 2", subj:"Bad attitude after warning", len:"4 min", out:"Naughty list review" },
-    { kid:"Brodonahue", n:"5 of 5", subj:"Fighting again at bedtime", len:"6 min", out:"Placed on naughty list" }
+    { kid:"Brodonahue", n:"1 of 4", subj:"Listening to parents", len:"4 min", out:"Promised to improve" },
+    { kid:"Brodonahue", n:"2 of 4", subj:"Playing nicely with siblings", len:"3 min", out:"Warning noted" },
+    { kid:"Ninjitsu", n:"1 of 1", subj:"Fighting with brothers", len:"4 min", out:"Sorry said, mood unchanged" },
+    { kid:"Nuggie", n:"1 of 1", subj:"Fighting with siblings", len:"3 min", out:"Warning noted" },
+    { kid:"Brodonahue", n:"3 of 4", subj:"General good behaviour", len:"5 min", out:"Elf follow-up assigned" },
+    { kid:"Brodonahue", n:"4 of 4", subj:"Fighting again at bedtime", len:"6 min", out:"Placed on naughty list" }
   ],
   tradition: [
     ["Catholic household: Christmas Eve is the big night", "24 DEC", true],
@@ -460,13 +457,13 @@ const CFG = {
     { from:"Mrs. Claus", subj:"Please Let Me Help", time:"6:48 PM", unread:true,
       body:"Dear Team,\n\nI know Santa is upset and I understand why. I would still like it on record that these are good children having a hard week. I am holding the cookie order. Not cancelling it. Holding it.\n\nI will ask Santa to review again before Christmas Eve. The children can help by showing kindness without being told.\n\nWith love,\nMrs. C" },
     { from:"Elf Baramicus", subj:"Brodonahue: Call Count Update", time:"6:30 PM", unread:true,
-      body:"Boss, Brodonahue now has five calls on file. Two more today. Fighting at dinner and fighting again at bedtime. I am out of snacks and out of ideas.\n\nSpecial Ops is requesting backup.\n\nBaramicus" },
-    { from:"Elf Bernie", subj:"Ninjitsu: Two Calls and a Sad Elf", time:"6:05 PM", unread:false,
-      body:"Boss, Ninjitsu took two calls from your desk today. Her first of the year. She went very quiet afterwards, which tells me she heard you.\n\nThis is not an excuse. Just an observation.\n\nBernie" },
-    { from:"Elf Bonnie", subj:"Nuggie: Two Calls Logged", time:"5:40 PM", unread:false,
-      body:"Boss, Nuggie took two calls today as well. His first of the year. He said sorry to his sister after the second one. It was a start.\n\nBonnie" },
+      body:"Boss, Brodonahue now has four calls on file. One more today for fighting again at bedtime. I am out of snacks and out of ideas.\n\nSpecial Ops is requesting backup.\n\nBaramicus" },
+    { from:"Elf Bernie", subj:"Ninjitsu: One Call and a Sad Elf", time:"6:05 PM", unread:false,
+      body:"Boss, Ninjitsu took a call from your desk today. Her first of the year. She went very quiet afterwards, which tells me she heard you.\n\nThis is not an excuse. Just an observation.\n\nBernie" },
+    { from:"Elf Bonnie", subj:"Nuggie: One Call Logged", time:"5:40 PM", unread:false,
+      body:"Boss, Nuggie took a call today as well. His first of the year. He said sorry to his sister afterwards. It was a start.\n\nBonnie" },
     { from:"Santa Claus", subj:"The Hotline Log Is Getting Long", time:"5:15 PM", unread:false,
-      body:"Team,\n\nNine calls this year from my desk to one house. That is a record for the Sydney zone and I do not want to make a tenth.\n\nKind words, hands to yourself, listen the first time. Is that really so hard?\n\nSanta" }
+      body:"Team,\n\nSix calls this year from my desk to one house. That is a lot for the Sydney zone and I do not want to make a seventh.\n\nKind words, hands to yourself, listen the first time. Is that really so hard?\n\nSanta" }
   ],
   pool: [
     { from:"Santa Claus", subj:"How to Leave the Naughty List", body:"Team, a child leaves the Naughty List by showing steady kindness. Not one good hour. A good week. Log every small thing.\n\nSanta" },
@@ -482,10 +479,10 @@ const CFG = {
   ],
   ticker: [
     "<b>SANTA:</b> Ninjitsu, Nuggie and Brodonahue now on the Naughty List. Gifts on hold.",
-    "<b>HOTLINE:</b> Nine calls on file for this house. Zone record.",
-    "<b>ELF BERNIE:</b> Ninjitsu took her first calls of the year. Very quiet since.",
-    "<b>ELF BONNIE:</b> Nuggie said sorry after call two. A start.",
-    "<b>ELF BARAMICUS:</b> Brodonahue at five calls. Requesting backup.",
+    "<b>HOTLINE:</b> Six calls on file for this house.",
+    "<b>ELF BERNIE:</b> Ninjitsu took her first call of the year. Very quiet since.",
+    "<b>ELF BONNIE:</b> Nuggie said sorry after his call. A start.",
+    "<b>ELF BARAMICUS:</b> Brodonahue at four calls. Requesting backup.",
     "<b>MRS. CLAUS:</b> Cookie order on hold, not cancelled. Early bed advised.",
     "<b>WORKSHOP:</b> All gift stations locked.",
     "<b>SLEIGH:</b> Sydney stop pending Naughty List review.",
