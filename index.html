@@ -112,7 +112,7 @@ body.idle{cursor:none}
 .elf .st em{display:block;font-style:normal;color:#9fd2b8;margin-top:2px}
 
 /* nice list */
-.kid{display:grid;grid-template-columns:200px 164px 1fr;gap:12px;align-items:center;padding:10px 6px;border-bottom:1px solid rgba(244,201,93,.2)}
+.kid{display:grid;grid-template-columns:200px minmax(0,1fr);gap:14px;align-items:center;padding:8px 6px;border-bottom:1px solid rgba(244,201,93,.2)}
 .kid:last-child{border-bottom:0}
 .kid.watch{background:linear-gradient(90deg,rgba(255,176,32,.12),transparent);animation:watch 2.2s ease-in-out infinite}
 @keyframes watch{50%{box-shadow:inset 0 0 0 1px rgba(255,176,32,.55)}}
@@ -121,7 +121,7 @@ body.idle{cursor:none}
   background:radial-gradient(circle at 30% 25%,#e8394f,var(--red2));border:2.5px solid var(--gold);box-shadow:0 0 12px rgba(244,201,93,.4);flex:none}
 .kid:nth-child(2) .av{background:radial-gradient(circle at 30% 25%,#2f9d6b,#0b4a31)}
 .kid:nth-child(3) .av{background:radial-gradient(circle at 30% 25%,#f7d77a,#b8861f);color:#5a1a00}
-.who .nm{font:700 23px/1 "Barlow Condensed",sans-serif;color:#fff;letter-spacing:.03em}
+.who .nm{font:700 24px/1 "Barlow Condensed",sans-serif;color:#fff;letter-spacing:.03em}
 .who .sub{font-size:12px;color:#a9d6bf;margin-top:3px;line-height:1.25}
 .stat{display:flex;gap:8px;align-items:center}
 .stat .ck{width:34px;height:34px;border-radius:50%;border:2px solid var(--ok);display:grid;place-items:center;flex:none;animation:pop 2.5s ease-in-out infinite;background:rgba(61,220,132,.1)}
@@ -141,7 +141,12 @@ body.idle{cursor:none}
 .spark{width:100%;height:26px;margin-top:4px}
 .spark polyline{fill:none;stroke:var(--gold);stroke-width:1.8;stroke-dasharray:400;stroke-dashoffset:400;animation:draw 3s ease forwards}
 @keyframes draw{to{stroke-dashoffset:0}}
-.obs{list-style:none;font-size:13.5px;line-height:1.3;color:#e0f2e8}
+.obs{list-style:none;font-size:13px;line-height:1.25;color:#e0f2e8}
+.lc{display:grid;gap:5px;min-width:0}
+.lc .stat b{display:inline;font-size:16px}
+.lc .stat>div:nth-child(2){display:flex;gap:5px;flex-wrap:wrap;flex:1;min-width:0}
+.lc .idx{min-width:0}
+.lc .cal{justify-content:space-between}
 .obs li{position:relative;padding-left:14px;margin:2px 0}
 .obs li::before{content:"";position:absolute;left:2px;top:6px;width:5px;height:5px;border-radius:50%;background:var(--gold)}
 .obs li.warn{color:#ffd9a0}.obs li.warn::before{background:var(--amber)}
@@ -547,12 +552,13 @@ setInterval(()=>{ck.forEach((v,i)=>{ck[i]=v+1; if(ck[i]>45+Math.random()*30) ck[
 const ZONES=[[0,"VERY NAUGHTY","#ff4d5e"],[22,"NAUGHTY","#ff6b6b"],[40,"BORDERLINE","#ffb020"],[62,"MOSTLY NICE","#c9e86a"],[82,"NICE","#3ddc84"]];
 $('nice').innerHTML = CFG.kids.map((k,i)=>`
 <div class="kid ${k.naughty?'naughty':(k.watch?'watch':'')}">
-  <div class="who"><div class="av">${k.name[0]}</div><div><div class="nm">${k.name}</div><div class="sub">Age <b>${k.age}</b></div></div></div>
-  <div><div class="stat"><div class="ck">${k.naughty?xSvg:(k.watch?warnSvg:tickSvg)}</div><div><b>${k.status[0]}</b><b>${k.status[1]}</b></div></div>
-    <div class="idx"><div class="row"><span class="lbl"></span><b id="zn${i}" style="margin-left:auto">--</b></div>
-      <div class="scale"><i class="mk" id="mk${i}"></i></div><div class="ends"><span>NAUGHTY</span><span>NICE</span></div>
-      <div class="cal"><i class="led amber"></i> REVIEW UNDERWAY</div></div></div>
-  <div><div class="h">Ways off the naughty list</div><ul class="obs up">${k.obs.map(o=>`<li>${o[0]}<span class="pt">+${o[1]}</span></li>`).join('')}</ul></div>
+  <div class="lc">
+    <div class="who"><div class="av">${k.name[0]}</div><div><div class="nm">${k.name}</div><div class="sub">Age <b>${k.age}</b></div></div></div>
+    <div class="stat"><div class="ck">${k.naughty?xSvg:(k.watch?warnSvg:tickSvg)}</div><div><b>${k.status[0]}</b><b>${k.status[1]}</b></div></div>
+    <div class="idx"><div class="scale"><i class="mk" id="mk${i}"></i></div><div class="ends"><span>NAUGHTY</span><span>NICE</span></div>
+      <div class="cal"><span style="display:flex;align-items:center;gap:6px"><i class="led amber"></i> REVIEW UNDERWAY</span><b id="zn${i}" style="font-size:12px;letter-spacing:.08em">--</b></div></div>
+  </div>
+  <div class="rc"><div class="h">Ways off the naughty list</div><ul class="obs up">${k.obs.map(o=>`<li>${o[0]}<span class="pt">+${o[1]}</span></li>`).join('')}</ul></div>
 </div>`).join('');
 const live=CFG.kids.map(()=>60);
 function swing(){
