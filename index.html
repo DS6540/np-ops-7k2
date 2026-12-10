@@ -316,7 +316,7 @@ body.idle{cursor:none}
               <div class="fam" id="famName"></div>
               <div class="mon" id="monLine"></div>
               <div class="addr" id="addr"></div>
-              <div class="file">ASSIGNED ELF TEAM: 3 &nbsp;|&nbsp; PRIORITY: HIGH</div>
+              <div class="file">ASSIGNED ELF TEAM: 3 &nbsp;|&nbsp; PRIORITY: MEDIUM</div>
             </div>
             <div class="ring">
               <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" stroke="rgba(0,0,0,.4)" stroke-width="10" fill="none"/>
@@ -355,7 +355,7 @@ body.idle{cursor:none}
     <!-- MIDDLE -->
     <section class="col">
       <div class="panel" data-grp="0" data-name="Nice List">
-        <h2><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 12l4 4 6-8"/></svg>Nice List Monitoring<span class="tag"><i class="led amber"></i> REVIEW REQUESTED</span></h2>
+        <h2><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 12l4 4 6-8"/></svg>Nice List Monitoring<span class="tag"><i class="led amber"></i> REVIEW DUE SOON</span></h2>
         <div class="body" style="padding-top:4px" id="nice"></div>
       </div>
 
@@ -430,16 +430,16 @@ const CFG = {
   address: ["Sydney NSW", "Australia"],
   kids: [
     { id:"nina", name:"Ninjitsu", age:9, elf:"Bernie", elfRole:"Senior Field Elf", elfHat:"#c8102e",
-      status:["ON THE","NAUGHTY LIST"], watch:true, naughty:true, lo:22, hi:56, score:22.0, gift:78, stage:"Gift wrap", eta:"On hold",
-      trend:[92,93,92,94,95,94,95,96,95,96,96,94,88,80,55,36,44,58], ph:0, per:5.2,
+      status:["ON THE","NAUGHTY LIST"], watch:true, naughty:true, lo:30, hi:66, score:30.0, gift:82, stage:"Gift wrap", eta:"On hold",
+      trend:[92,93,92,94,95,94,95,96,95,96,96,94,88,80,55,36,44,58,63,68], ph:0, per:5.2,
       obs:[["Say sorry and mean it",5],["Use words, not shouting",5],["Keep hands to yourself",5],["Listen to parents the first time",4],["Be a kind role model for the younger ones",4]] },
     { id:"adrian", name:"Nuggie", age:8, elf:"Bonnie", elfRole:"Field Elf", elfHat:"#c8102e",
-      status:["ON THE","NAUGHTY LIST"], watch:true, naughty:true, lo:20, hi:52, score:18.0, gift:71, stage:"Gift wrap", eta:"On hold",
-      trend:[88,89,90,91,90,92,91,92,93,93,93,91,85,78,52,32,40,54], ph:2.1, per:6.3,
+      status:["ON THE","NAUGHTY LIST"], watch:true, naughty:true, lo:28, hi:62, score:28.0, gift:76, stage:"Gift wrap", eta:"On hold",
+      trend:[88,89,90,91,90,92,91,92,93,93,93,91,85,78,52,32,40,54,59,64], ph:2.1, per:6.3,
       obs:[["Say sorry and mean it",5],["Walk away from an argument",5],["Keep hands to yourself",5],["Take a breath before reacting",4],["Make up with siblings",4]] },
     { id:"brody", name:"Brodonahue", age:5, elf:"Baramicus", elfRole:"Special Ops Elf", elfHat:"#1b1b1f",
-      status:["ON THE","NAUGHTY LIST"], watch:true, naughty:true, lo:16, hi:46, score:12.0, gift:58, stage:"Quality check", eta:"On hold",
-      trend:[66,70,69,72,71,70,73,72,74,73,74,70,66,62,40,24,32,46], ph:4.0, per:4.4,
+      status:["ON THE","NAUGHTY LIST"], watch:true, naughty:true, lo:24, hi:56, score:22.0, gift:64, stage:"Quality check", eta:"On hold",
+      trend:[66,70,69,72,71,70,73,72,74,73,74,70,66,62,40,24,32,46,51,56], ph:4.0, per:4.4,
       obs:[["Say sorry when it goes wrong",5],["Keep hands to yourself",5],["Use an inside voice",4],["Use kind words and good manners",4],["Share toys with siblings",4]] }
   ],
   calls: [
@@ -461,43 +461,43 @@ const CFG = {
     ["Christmas Day family time", "25 DEC", true]
   ],
   reindeer: ["Dasher","Dancer","Prancer","Vixen","Comet","Cupid","Donner","Blitzen","Rudolph"],
-  systems: [["Runner wax",94],["Magic dust",88],["Reindeer feed",97],["Navigation",100],["Cookie reserve",72],["Carrot supply",85]],
+  systems: [["Runner wax",95],["Magic dust",90],["Reindeer feed",98],["Navigation",100],["Cookie reserve",76],["Carrot supply",88]],
   messages: [
-    { from:"Santa Claus", subj:"Review Noted: Still on the List", time:"7:20 PM", unread:true,
-      body:"Team,\n\nGood reports. Very good. All three elves have asked for a review and I will give them one. For now Ninjitsu, Nuggie and Brodonahue stay on the Naughty List. One good day is a start and I want to see a few more.\n\nIf tomorrow looks like today I will move them up.\n\nKeep logging. Tell the kids I noticed.\n\nSanta" },
-    { from:"Elf Baramicus", subj:"Brodonahue: A Much Better Day", time:"6:50 PM", unread:true,
-      body:"Boss, Brodonahue had a much better day. Inside voice most of the time. Please and thank you at dinner. Bedtime with no fighting at all. Zero calls needed.\n\nI am cautiously proud. I recommend a status review.\n\nBaramicus" },
-    { from:"Elf Bonnie", subj:"Nuggie: Calm All Day", time:"6:25 PM", unread:true,
-      body:"Boss, Nuggie has been calm all day. He walked away from one argument and came back later with a sorry. He finished his chores without a reminder.\n\nRequesting a status review when you have a minute.\n\nBonnie" },
-    { from:"Elf Bernie", subj:"Ninjitsu: Request to Review Status", time:"6:00 PM", unread:false,
-      body:"Boss, I am formally requesting a review of Ninjitsu's status. She had a very good day. Used her words, kept her hands to herself and set the table without being asked. I also saw her help Brodonahue with his shoes.\n\nI think the list is working. I think she is ready for a second look.\n\nBernie" },
-    { from:"Mrs. Claus", subj:"I Knew They Had It in Them", time:"5:30 PM", unread:false,
-      body:"Dear Team,\n\nA hard week, a firm word from Santa and a good day to follow. I knew they had it in them.\n\nPlease remind Santa that steady beats perfect. I am keeping the cookie order warm.\n\nWith love,\nMrs. C" },
-    { from:"Elf Pebbles", subj:"The Line Has Turned Upward", time:"4:45 PM", unread:false,
-      body:"Boss,\n\nLook at the trend chart. The line has turned upward and it started the moment somebody tried. This is what I was hoping for.\n\nThe Trying list is getting longer.\n\nPebbles" }
+    { from:"Santa Claus", subj:"Review Coming Soon", time:"7:55 PM", unread:true,
+      body:"Team,\n\nFirst day of the school holidays. Three children at home all day with Grandma on duty. That is a stern test for any household. The reports say mostly good and I will take mostly good.\n\nThe review for Ninjitsu, Nuggie and Brodonahue is coming soon. I am setting aside time for it. One more steady day would help their case.\n\nSanta" },
+    { from:"Mrs. Claus", subj:"A Medal for Grandma", time:"7:30 PM", unread:true,
+      body:"Dear Team,\n\nA medal for Grandma please. A full day of holidays with three little ones and the house still standing. I call that a victory.\n\nPlease tell her a cookie tin is being filled in her name. And please remind Santa to be fair at the review.\n\nWith love,\nMrs. C" },
+    { from:"Elf Baramicus", subj:"Brodonahue: Holiday Day One Report", time:"7:00 PM", unread:true,
+      body:"Boss, Brodonahue's first day of the holidays went well. A few loud moments before lunch, fixed with a snack. The afternoon was calm. He played with his brother and sister for a good stretch and helped Grandma pack up the toys.\n\nI recommend the review goes ahead.\n\nBaramicus" },
+    { from:"Elf Bonnie", subj:"Nuggie: Steady All Day", time:"6:30 PM", unread:false,
+      body:"Boss, Nuggie was steady all day. One small squabble over the TV remote and he sorted it out with words. He did a chore without a reminder. Grandma gave him a thumbs up.\n\nI am requesting the review.\n\nBonnie" },
+    { from:"Elf Bernie", subj:"Ninjitsu: Strong Day, Review Please", time:"6:00 PM", unread:false,
+      body:"Boss, Ninjitsu had a strong day. She helped Grandma in the kitchen and kept the peace when the others got loud. One eye roll before lunch. I am letting it pass.\n\nPlease schedule her review.\n\nBernie" },
+    { from:"Elf Pebbles", subj:"Trying Is Becoming a Habit", time:"5:20 PM", unread:false,
+      body:"Boss,\n\nThere have been more good days than bad lately. That is not luck. That is a habit starting.\n\nThe Trying list is turning into the Doing list.\n\nPebbles" }
   ],
   pool: [
-    { from:"Santa Claus", subj:"Review Still Pending", body:"Team, I have the review file open on my desk. Three more good days and I will sign it. Keep the reports coming.\n\nSanta" },
-    { from:"Mrs. Claus", subj:"Cookie Order: Warming Up", body:"Dear Team,\n\nThe oven is on and the cookie order is warming up. I would love to see it go out on the sleigh.\n\nMrs. C" },
-    { from:"Elf Bernie", subj:"Ninjitsu: Kind Words Logged", body:"Boss, Ninjitsu said something kind to Nuggie without being asked. Logged, stamped and filed.\n\nBernie" },
-    { from:"Elf Bonnie", subj:"Nuggie: Helping Hand", body:"Boss, Nuggie helped Brodonahue pack up his toys. Nobody asked him to. I may need to sit down.\n\nBonnie" },
-    { from:"Elf Baramicus", subj:"Porkie Report: Back on Sofa Duty", body:"Boss, Porkie the sausage dog is out from under the couch and back on sofa duty. Peace has returned to the house. One biscuit approved.\n\nBaramicus" },
-    { from:"Head Elf Pepper", subj:"Gift Line: Ready to Restart", body:"Boss, the wrap line is idle but ready. Give me the word and all three gifts roll again within the hour.\n\nPepper" },
-    { from:"Chief Reindeer Officer", subj:"Sydney Route: Looking Hopeful", body:"Team, the Sydney stop is still pending but the reindeer are feeling hopeful. Rudolph polished his nose.\n\nRudolph out." },
-    { from:"Elf Baramicus", subj:"Brodonahue: Shared a Toy", body:"Boss, Brodonahue shared a toy with his brother and did not ask for it back. A first. Special Ops is very moved.\n\nBaramicus" },
-    { from:"Elf Pebbles", subj:"Trying List Update", body:"Boss, three names on the Trying list today and every one of them earned the spot. Small steps count.\n\nPebbles" },
-    { from:"Elf Bernie", subj:"Sibling Truce Holding", body:"Boss, the sibling truce has now lasted most of the day. I am keeping my eye on the clock and my fingers crossed.\n\nBernie" }
+    { from:"Santa Claus", subj:"Review File Updated", body:"Team, I have added today's reports to the review file. The pile of good notes is getting taller. Keep them coming.\n\nSanta" },
+    { from:"Mrs. Claus", subj:"Grandma Cookie Tin", body:"Dear Team,\n\nThe cookie tin for Grandma is packed and ready. She has earned every crumb.\n\nMrs. C" },
+    { from:"Elf Bernie", subj:"Ninjitsu: Gentle with Brodonahue", body:"Boss, Ninjitsu was gentle with Brodonahue over a puzzle that did not fit. No shouting. A lot of patience. Logged.\n\nBernie" },
+    { from:"Elf Bonnie", subj:"Nuggie: Chores Done", body:"Boss, Nuggie finished his holiday chores before lunch. I checked the chart twice. It is accurate.\n\nBonnie" },
+    { from:"Elf Baramicus", subj:"Porkie Report: Holiday Mode", body:"Boss, Porkie the sausage dog has been following Grandma from room to room. Loyal and low to the ground. One biscuit approved.\n\nBaramicus" },
+    { from:"Head Elf Pepper", subj:"Gift Line Standing By", body:"Boss, the wrap line is standing by. When the review comes through all three gifts can ship within the hour.\n\nPepper" },
+    { from:"Chief Reindeer Officer", subj:"Sydney Route: Pending Review", body:"Team, the Sydney stop is still pending but the mood among the reindeer is up. Rudolph asked about carrots again.\n\nRudolph out." },
+    { from:"Elf Baramicus", subj:"Brodonahue: Quiet Time Win", body:"Boss, Brodonahue sat through an entire quiet time without being asked twice. I believe this is a record.\n\nBaramicus" },
+    { from:"Elf Pebbles", subj:"Holiday Report: Kindness Up", body:"Boss, kindness is up on every line of the chart. Small acts, all day. I have run out of room on the Trying list.\n\nPebbles" },
+    { from:"Elf Bernie", subj:"Holiday Rules Holding", body:"Boss, the three house rules are holding on day one of the holidays. Kind words, hands to yourself and listening first time.\n\nBernie" }
   ],
   ticker: [
-    "<b>SANTA:</b> Good day reported. Still on the Naughty List. Review pending.",
-    "<b>ELF BERNIE:</b> Ninjitsu had a great day and has asked for a status review.",
-    "<b>ELF BONNIE:</b> Nuggie calm all day. Review requested.",
-    "<b>ELF BARAMICUS:</b> Brodonahue much better. No calls needed today.",
-    "<b>ELF PEBBLES:</b> The trend line has turned upward. Trying is working.",
-    "<b>MRS. CLAUS:</b> Cookie order warming up.",
-    "<b>WORKSHOP:</b> Gift stations idle and ready to restart on Santa's word.",
+    "<b>SANTA:</b> Mostly good first day of the holidays. Review coming soon for all three.",
+    "<b>ELF BERNIE:</b> Ninjitsu strong all day. Review requested.",
+    "<b>ELF BONNIE:</b> Nuggie steady and helpful. Review requested.",
+    "<b>ELF BARAMICUS:</b> Brodonahue calm in the afternoon. Review recommended.",
+    "<b>MRS. CLAUS:</b> A medal for Grandma. Cookie tin on the way.",
+    "<b>ELF PEBBLES:</b> Kindness is up on every line of the chart.",
+    "<b>WORKSHOP:</b> Wrap line standing by for the review.",
     "<b>SLEIGH:</b> Sydney stop pending Naughty List review.",
-    "<b>SECURITY:</b> Porkie the sausage dog back on sofa duty. Biscuit approved.",
+    "<b>SECURITY:</b> Porkie the sausage dog on Grandma duty. Biscuit approved.",
     "<b>REMINDER:</b> Kind words, hands to yourself, listen the first time."
   ]
 };
@@ -562,7 +562,7 @@ $('nice').innerHTML = CFG.kids.map((k,i)=>`
     <div class="who"><div class="av">${k.name[0]}</div><div><div class="nm">${k.name}</div><div class="sub">Age <b>${k.age}</b></div></div></div>
     <div class="stat"><div class="ck">${k.naughty?xSvg:(k.watch?warnSvg:tickSvg)}</div><div><b>${k.status[0]}</b><b>${k.status[1]}</b></div></div>
     <div class="idx"><div class="scale"><i class="mk" id="mk${i}"></i></div><div class="ends"><span>NAUGHTY</span><span>NICE</span></div>
-      <div class="cal"><span style="display:flex;align-items:center;gap:6px"><i class="led amber"></i> REVIEW REQUESTED</span><b id="zn${i}" style="font-size:12px;letter-spacing:.08em">--</b></div></div>
+      <div class="cal"><span style="display:flex;align-items:center;gap:6px"><i class="led amber"></i> REVIEW DUE SOON</span><b id="zn${i}" style="font-size:12px;letter-spacing:.08em">--</b></div></div>
   </div>
   <div class="rc"><div class="h">Ways off the naughty list</div><ul class="obs up">${k.obs.map(o=>`<li>${o[0]}<span class="pt">+${o[1]}</span></li>`).join('')}</ul></div>
 </div>`).join('');
@@ -695,7 +695,7 @@ document.querySelectorAll('.col').forEach((col,ci)=>{
 });
 
 /* auto-refresh: if the server has a different BUILD than this page, reload with a fresh copy */
-const BUILD="08 DEC 19:28";
+const BUILD="10 DEC 20:08";
 $('build').textContent = BUILD;
 async function chkNew(){
   try{
