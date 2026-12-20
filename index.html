@@ -434,15 +434,15 @@ const CFG = {
     { id:"nina", name:"Ninjitsu", age:9, elf:"Bernie", elfRole:"Senior Field Elf", elfHat:"#c8102e",
       status:["NICE LIST","HOME STRETCH"], watch:false, naughty:false, lo:66, hi:93, score:78.0, gift:93, stage:"Final inspection", eta:"Christmas Eve",
       trend:[92,93,92,94,95,94,95,96,95,96,96,94,88,80,55,36,44,58,63,68,52,34,48,62,72,82,88,91,92,94,96,97,94,95], ph:0, per:5.2,
-      obs:[["Do what Mum, Dad and Grandma ask",5],["No complaining",5],["No fighting",5],["Eat all the food",4],["Do all the chores",4]] },
+      obs:[["Do what Mum, Dad and Grandma ask",5],["Own space, no germ sharing",5],["No complaining or fighting",5],["Eat all the food",4],["Do all the chores",4]] },
     { id:"adrian", name:"Nuggie", age:8, elf:"Bonnie", elfRole:"Field Elf", elfHat:"#c8102e",
       status:["NICE LIST","HOME STRETCH"], watch:false, naughty:false, lo:62, hi:90, score:74.0, gift:90, stage:"Final inspection", eta:"Christmas Eve",
       trend:[88,89,90,91,90,92,91,92,93,93,93,91,85,78,52,32,40,54,59,64,46,30,46,60,70,80,86,89,88,90,93,95,91,92], ph:2.1, per:6.3,
-      obs:[["Do what Mum, Dad and Grandma ask",5],["No complaining",5],["No fighting",5],["Eat all the food",4],["Do all the chores",4]] },
+      obs:[["Do what Mum, Dad and Grandma ask",5],["Own space, no germ sharing",5],["No complaining or fighting",5],["Eat all the food",4],["Do all the chores",4]] },
     { id:"brody", name:"Brodonahue", age:5, elf:"Baramicus", elfRole:"Special Ops Elf", elfHat:"#1b1b1f",
       status:["NICE LIST","HOME STRETCH"], watch:false, naughty:false, lo:64, hi:92, score:76.0, gift:92, stage:"Final inspection", eta:"Christmas Eve",
       trend:[66,70,69,72,71,70,73,72,74,73,74,70,66,62,40,24,32,46,51,56,40,22,32,42,54,64,72,78,86,92,92,93,96,97,94,95], ph:4.0, per:4.4,
-      obs:[["Do what Mum, Dad and Grandma ask",5],["No complaining",5],["No fighting",5],["Eat all the food",4],["Do all the chores",4]] }
+      obs:[["Do what Mum, Dad and Grandma ask",5],["Own space, no germ sharing",5],["No complaining or fighting",5],["Eat all the food",4],["Do all the chores",4]] }
   ],
   calls: [
     { kid:"Brodonahue", n:"1 of 4", subj:"Listening to parents", len:"4 min", out:"Promised to improve" },
@@ -465,6 +465,10 @@ const CFG = {
   reindeer: ["Dasher","Dancer","Prancer","Vixen","Comet","Cupid","Donner","Blitzen","Rudolph"],
   systems: [["Runner wax",97],["Magic dust",95],["Reindeer feed",98],["Navigation",100],["Cookie reserve",93],["Carrot supply",96]],
   messages: [
+    { from:"Santa Claus", subj:"Operation Healthy Christmas", time:"7:55 AM", unread:true,
+      body:"Team,\n\nNew orders from the front office. Nobody misses Christmas because of a sniffle. For the next few days every child stays in their own space. Own spot on the couch, own cup, own towel. Wave from across the room. Air hugs only.\n\nWash those hands. Cough into your elbow. Keep your germs to yourself.\n\nThis is not a punishment. It is how we keep everyone healthy and in one piece for the big day. Stay apart now and we all celebrate together.\n\nSanta" },
+    { from:"Mrs. Claus", subj:"Hands, Elbows and Fresh Air", time:"7:50 AM", unread:true,
+      body:"Dear Team,\n\nPlease remind the children about the three golden rules. Wash your hands. Cough into your elbow. Keep a little distance from your brothers and sister for now.\n\nI know it is hard when you are all together and excited. A wave and a smile from a few steps away is a lovely way to say I love you this week.\n\nThe cookie tin will be waiting for all three, fit and well.\n\nWith love,\nMrs. C" },
     { from:"Santa Claus", subj:"Home Stretch: Finish Strong", time:"6:45 AM", unread:true,
       body:"Team,\n\nWe are in the home stretch. The last few weeks have been up and down and I have seen all of it. Good days, rough days and some very good comebacks.\n\nI do not want anyone to spoil it now. Mum and Dad are flat out finishing work and getting ready for the holiday. The best present you can give them this week is help.\n\nDo what Mum, Dad and Grandma ask. No complaining. No fighting. Eat all the food. Do all the chores. Be nice.\n\nStay on the Nice List and the sleigh will come.\n\nSanta" },
     { from:"Mrs. Claus", subj:"Be a Helper This Week", time:"6:40 AM", unread:true,
@@ -479,26 +483,27 @@ const CFG = {
       body:"Boss,\n\nThe line has gone up and down these past weeks. That is normal. What counts is the direction and it is mostly up. A few steady days in a row would make it a very good finish.\n\nPebbles" }
   ],
   pool: [
-    { from:"Santa Claus", subj:"Checking the List Twice", body:"Team, I am checking the list twice and then once more. I want to find three nice names every time. Help me out.\n\nSanta" },
-    { from:"Mrs. Claus", subj:"Clean Plates Are Noticed", body:"Dear Team,\n\nA clean plate is a little thank you to whoever cooked. Santa notices and so do I.\n\nMrs. C" },
+    { from:"Santa Claus", subj:"Separate Spaces Check", body:"Team, I am checking that everyone is in their own space and washing up. Healthy kids go on the sleigh list. Sniffly kids do not like it. Keep your distance.\n\nSanta" },
+    { from:"Mrs. Claus", subj:"Own Cup, Own Towel", body:"Dear Team,\n\nEach child gets their own cup and their own towel this week. No sharing. I have labelled mine with a snowflake just to be safe.\n\nMrs. C" },
     { from:"Elf Bernie", subj:"Ninjitsu: Chore Check", body:"Boss, I will be checking Ninjitsu's chores first thing and again after lunch. A job done without a reminder is worth gold.\n\nBernie" },
     { from:"Elf Bonnie", subj:"Nuggie: Complaint Counter", body:"Boss, the complaint counter is at zero and I would like to keep it there. Nuggie is doing a nice job so far.\n\nBonnie" },
     { from:"Elf Baramicus", subj:"Brodonahue: Food Check", body:"Boss, Brodonahue is working on the plate. Vegetables first. Special Ops is on the case.\n\nBaramicus" },
     { from:"Head Elf Pepper", subj:"Gift Line: Final Inspection", body:"Boss, every gift is in final inspection. The checklist says one thing. Gifts ship when the Nice List holds.\n\nPepper" },
     { from:"Chief Reindeer Officer", subj:"Sydney Route: Fuelled and Ready", body:"Team, the reindeer are fuelled, the route is mapped and Rudolph is practising his landing lights. We only need the green light.\n\nRudolph out." },
     { from:"Elf Baramicus", subj:"Porkie Report: Helper Duty", body:"Boss, Porkie the sausage dog is on helper duty. He cleans up the crumbs. Nobody asked him. That is the standard.\n\nBaramicus" },
-    { from:"Elf Pebbles", subj:"Small Things Add Up", body:"Boss, a made bed, a kind word and a thank you. Small things add up to a Nice List.\n\nPebbles" },
+    { from:"Elf Pebbles", subj:"Air Hugs Count Double", body:"Boss, an air hug from across the room counts double on the Nice List this week. It shows you care about their health.\n\nPebbles" },
     { from:"Santa Claus", subj:"Say Thank You to Grandma", body:"Team, remind them to say thank you to Grandma. She works harder than a whole shift of elves.\n\nSanta" }
   ],
   ticker: [
     "<b>SANTA:</b> Home stretch. Stay on the Nice List and the sleigh will come.",
     "<b>THE RULES:</b> Do what you are asked. No complaining. No fighting. Eat the food. Do the chores. Be nice.",
+    "<b>HEALTH DESK:</b> Own space. Own cup. Wash hands. Air hugs only. Keep everyone well for Christmas.",
     "<b>MRS. CLAUS:</b> Mum and Dad are busy. Be a helper this week.",
     "<b>ELF BERNIE:</b> Ninjitsu, help without being asked.",
     "<b>ELF BONNIE:</b> Nuggie, complaint counter at zero. Keep it there.",
     "<b>ELF BARAMICUS:</b> Brodonahue, clean plate and kind hands.",
     "<b>ELF PEBBLES:</b> Ups and downs lately. Steady days will finish it well.",
-    "<b>WORKSHOP:</b> All gifts in final inspection.",
+    "<b>WORKSHOP:</b> All gifts in final inspection. Elves washing hands every hour.",
     "<b>SLEIGH:</b> Fuelled and ready. Waiting on the green light.",
     "<b>SECURITY:</b> Porkie the sausage dog is on crumb duty. Nobody asked him."
   ]
@@ -697,7 +702,7 @@ document.querySelectorAll('.col').forEach((col,ci)=>{
 });
 
 /* auto-refresh: if the server has a different BUILD than this page, reload with a fresh copy */
-const BUILD="20 DEC 21:10";
+const BUILD="21 DEC 08:00";
 $('build').textContent = BUILD;
 async function chkNew(){
   try{
