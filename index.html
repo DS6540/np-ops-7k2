@@ -293,7 +293,7 @@ body.idle{cursor:none}
       <path d="M30 86 L50 82 L70 86" stroke="#f4c95d" stroke-width="2.5" fill="none" stroke-linecap="round"/>
     </svg>
     <div class="brand">
-      <div class="kick">SATURDAY STATUS &nbsp;|&nbsp; WELCOME HOME NINJITSU</div>
+      <div class="kick">SUNDAY STATUS &nbsp;|&nbsp; HOME STRETCH TO CHRISTMAS</div>
       <h1>Santa's Operations Center</h1>
       <div class="sub">Naughty &amp; Nice Division &nbsp;|&nbsp; Family Monitoring Unit &nbsp;|&nbsp; Clearance: Santa Level 9</div>
     </div>
@@ -318,7 +318,7 @@ body.idle{cursor:none}
               <div class="fam" id="famName"></div>
               <div class="mon" id="monLine"></div>
               <div class="addr" id="addr"></div>
-              <div class="file">ASSIGNED ELF TEAM: 3 &nbsp;|&nbsp; PRIORITY: CELEBRATE</div>
+              <div class="file">ASSIGNED ELF TEAM: 3 &nbsp;|&nbsp; PRIORITY: HIGH</div>
             </div>
             <div class="ring">
               <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" stroke="rgba(0,0,0,.4)" stroke-width="10" fill="none"/>
@@ -328,7 +328,7 @@ body.idle{cursor:none}
           </div>
           <div class="msn">
             <div><span class="lbl">Assignment</span><b><i class="led"></i> ACTIVE</b></div>
-            <div><span class="lbl">Mission Status</span><b style="color:var(--ok)">ALL GOOD</b></div>
+            <div><span class="lbl">Mission Status</span><b style="color:var(--amber)">HOME STRETCH</b></div>
             <div><span class="lbl">Next Report</span><b id="nextRep">--:--</b></div>
           </div>
           <div class="elves" id="elves"></div>
@@ -357,7 +357,7 @@ body.idle{cursor:none}
     <!-- MIDDLE -->
     <section class="col">
       <div class="panel" data-grp="0" data-name="Nice List">
-        <h2><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 12l4 4 6-8"/></svg>Nice List Monitoring<span class="tag"><i class="led"></i> ALL ON THE NICE LIST</span></h2>
+        <h2><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 12l4 4 6-8"/></svg>Nice List Monitoring<span class="tag"><i class="led amber"></i> HOME STRETCH</span></h2>
         <div class="body" style="padding-top:4px" id="nice"></div>
       </div>
 
@@ -432,17 +432,17 @@ const CFG = {
   address: ["Sydney NSW", "Australia"],
   kids: [
     { id:"nina", name:"Ninjitsu", age:9, elf:"Bernie", elfRole:"Senior Field Elf", elfHat:"#c8102e",
-      status:["NICE LIST","WELCOME HOME"], watch:false, naughty:false, lo:76, hi:99, score:90.0, gift:99, stage:"Wrapped with extra care", eta:"Christmas Eve",
-      trend:[92,93,92,94,95,94,95,96,95,96,96,94,88,80,55,36,44,58,63,68,52,34,48,62,72,82,88,91,92,94,96,97], ph:0, per:5.2,
-      obs:[["Enjoy being home",5],["Take it easy and rest up",5],["Let everyone spoil you a little",5],["Cosy things and good snacks",4],["Nothing to prove, nothing to earn",4]] },
+      status:["NICE LIST","HOME STRETCH"], watch:false, naughty:false, lo:66, hi:93, score:78.0, gift:93, stage:"Final inspection", eta:"Christmas Eve",
+      trend:[92,93,92,94,95,94,95,96,95,96,96,94,88,80,55,36,44,58,63,68,52,34,48,62,72,82,88,91,92,94,96,97,94,95], ph:0, per:5.2,
+      obs:[["Do what Mum, Dad and Grandma ask",5],["No complaining",5],["No fighting",5],["Eat all the food",4],["Do all the chores",4]] },
     { id:"adrian", name:"Nuggie", age:8, elf:"Bonnie", elfRole:"Field Elf", elfHat:"#c8102e",
-      status:["NICE LIST","WELL DONE"], watch:false, naughty:false, lo:68, hi:96, score:84.0, gift:95, stage:"Sleigh loading", eta:"Christmas Eve",
-      trend:[88,89,90,91,90,92,91,92,93,93,93,91,85,78,52,32,40,54,59,64,46,30,46,60,70,80,86,89,88,90,93,95], ph:2.1, per:6.3,
-      obs:[["Keep being kind and helpful",5],["Look after Ninjitsu",5],["Say thank you to Grandma",4],["Help Mum and Dad where you can",4],["Practice piano",4]] },
+      status:["NICE LIST","HOME STRETCH"], watch:false, naughty:false, lo:62, hi:90, score:74.0, gift:90, stage:"Final inspection", eta:"Christmas Eve",
+      trend:[88,89,90,91,90,92,91,92,93,93,93,91,85,78,52,32,40,54,59,64,46,30,46,60,70,80,86,89,88,90,93,95,91,92], ph:2.1, per:6.3,
+      obs:[["Do what Mum, Dad and Grandma ask",5],["No complaining",5],["No fighting",5],["Eat all the food",4],["Do all the chores",4]] },
     { id:"brody", name:"Brodonahue", age:5, elf:"Baramicus", elfRole:"Special Ops Elf", elfHat:"#1b1b1f",
-      status:["NICE LIST","WELL DONE"], watch:false, naughty:false, lo:72, hi:98, score:88.0, gift:97, stage:"Sleigh loading", eta:"Christmas Eve",
-      trend:[66,70,69,72,71,70,73,72,74,73,74,70,66,62,40,24,32,46,51,56,40,22,32,42,54,64,72,78,86,92,92,93,96,97], ph:4.0, per:4.4,
-      obs:[["Keep being kind and helpful",5],["Look after Ninjitsu",5],["Say thank you to Grandma",4],["Help Mum and Dad where you can",4],["Practice piano",4]] }
+      status:["NICE LIST","HOME STRETCH"], watch:false, naughty:false, lo:64, hi:92, score:76.0, gift:92, stage:"Final inspection", eta:"Christmas Eve",
+      trend:[66,70,69,72,71,70,73,72,74,73,74,70,66,62,40,24,32,46,51,56,40,22,32,42,54,64,72,78,86,92,92,93,96,97,94,95], ph:4.0, per:4.4,
+      obs:[["Do what Mum, Dad and Grandma ask",5],["No complaining",5],["No fighting",5],["Eat all the food",4],["Do all the chores",4]] }
   ],
   calls: [
     { kid:"Brodonahue", n:"1 of 4", subj:"Listening to parents", len:"4 min", out:"Promised to improve" },
@@ -459,48 +459,48 @@ const CFG = {
     ["Dessert: Tio Mario in charge this year", "ASSIGNED", true],
     ["Cousins Averie and Eggle (Huevito) on Santa's radar", "24 DEC", true],
     ["American tradition: Christmas cookies for Santa", "24 DEC", true],
-    ["Santa delivery to Sydney (Zone 1)", "ON THE LIST", true],
+    ["Santa delivery to Sydney (Zone 1)", "FINAL CHECK", false],
     ["Christmas Day family time", "25 DEC", true]
   ],
   reindeer: ["Dasher","Dancer","Prancer","Vixen","Comet","Cupid","Donner","Blitzen","Rudolph"],
-  systems: [["Runner wax",99],["Magic dust",97],["Reindeer feed",98],["Navigation",100],["Cookie reserve",95],["Carrot supply",97]],
+  systems: [["Runner wax",97],["Magic dust",95],["Reindeer feed",98],["Navigation",100],["Cookie reserve",93],["Carrot supply",96]],
   messages: [
-    { from:"Elf Bernie", subj:"Ninjitsu Is Home", time:"6:45 PM", unread:true,
-      body:"Boss,\n\nNinjitsu is home. I did a lap of the workshop and rang every bell we have.\n\nHer spot on the Nice List stayed warm the whole time, just as promised. Her gifts are wrapped with extra care and they are the shiniest in the building.\n\nBest news of the year.\n\nBernie" },
-    { from:"Mrs. Claus", subj:"The Cookie Tin Is Open", time:"6:40 PM", unread:true,
-      body:"Dear Team,\n\nThe cookie tin set aside for Ninjitsu is officially open. Hot chocolate too. No strings, no conditions. It is just hers.\n\nI am so happy I could cry into the icing.\n\nWith love,\nMrs. C" },
-    { from:"Elf Pepper", subj:"The Boss Is Grinning", time:"6:35 PM", unread:true,
-      body:"Team,\n\nNews from the front office. The boss read the good news and grinned from ear to ear. Then he went out and gave the reindeer an extra carrot each.\n\nI have not seen him this happy all year.\n\nPepper" },
-    { from:"Elf Bonnie", subj:"Nuggie: Well Done", time:"6:25 PM", unread:false,
-      body:"Boss, Nuggie did very well with Grandma while the family was away. Calm, kind and helpful. He was brave and he looked after his little brother. Gold star for Nuggie.\n\nBonnie" },
-    { from:"Elf Baramicus", subj:"Brodonahue: Well Done", time:"6:15 PM", unread:false,
-      body:"Boss, Brodonahue was great with Grandma. Good listening, good manners and a big caring heart. Special Ops is proud and a little bit emotional.\n\nBaramicus" },
-    { from:"Elf Pebbles", subj:"Good Hearts, All Three", time:"6:05 PM", unread:false,
-      body:"Boss,\n\nA hard week and three good hearts. The boys showed up and Ninjitsu pushed through. Whatever the dashboard sees of the past, this is the part that matters.\n\nWelcome home.\n\nPebbles" }
+    { from:"Santa Claus", subj:"Home Stretch: Finish Strong", time:"6:45 AM", unread:true,
+      body:"Team,\n\nWe are in the home stretch. The last few weeks have been up and down and I have seen all of it. Good days, rough days and some very good comebacks.\n\nI do not want anyone to spoil it now. Mum and Dad are flat out finishing work and getting ready for the holiday. The best present you can give them this week is help.\n\nDo what Mum, Dad and Grandma ask. No complaining. No fighting. Eat all the food. Do all the chores. Be nice.\n\nStay on the Nice List and the sleigh will come.\n\nSanta" },
+    { from:"Mrs. Claus", subj:"Be a Helper This Week", time:"6:40 AM", unread:true,
+      body:"Dear Team,\n\nMum and Dad are busy and tired and they are doing it all for the family. Please remind the children that a helping hand, a kind word and a clean plate make a big difference this week.\n\nThe cookie tin is ready for Christmas Eve.\n\nWith love,\nMrs. C" },
+    { from:"Elf Bernie", subj:"Ninjitsu: Final Stretch Mission", time:"6:30 AM", unread:true,
+      body:"Boss, Ninjitsu's mission is simple. Help without being asked and keep the peace. She has come a long way and I know she can finish well.\n\nBernie" },
+    { from:"Elf Bonnie", subj:"Nuggie: Final Stretch Mission", time:"6:20 AM", unread:false,
+      body:"Boss, Nuggie's mission is no complaining and no fighting. Eat the food, do the chores, say thank you. He has shown he can. Now he needs to do it every day.\n\nBonnie" },
+    { from:"Elf Baramicus", subj:"Brodonahue: Final Stretch Mission", time:"6:10 AM", unread:false,
+      body:"Boss, Brodonahue's mission is to listen and help. Clean plate, tidy room and kind hands. Special Ops will be on watch all week.\n\nBaramicus" },
+    { from:"Elf Pebbles", subj:"Ups and Downs, Still Climbing", time:"6:00 AM", unread:false,
+      body:"Boss,\n\nThe line has gone up and down these past weeks. That is normal. What counts is the direction and it is mostly up. A few steady days in a row would make it a very good finish.\n\nPebbles" }
   ],
   pool: [
-    { from:"Elf Bernie", subj:"Ninjitsu: Gold Ribbon, Again", body:"Boss, I put another gold ribbon on Ninjitsu's gift line. Then I put one on mine. It felt like a gold ribbon kind of day.\n\nBernie" },
-    { from:"Mrs. Claus", subj:"Hot Chocolate Report", body:"Dear Team,\n\nThe hot chocolate is on and the marshmallows are out. Tell the children there is plenty for all three.\n\nMrs. C" },
-    { from:"Elf Bonnie", subj:"Nuggie: Quiet Pride", body:"Boss, I am not saying I am proud of Nuggie. I am saying I have a lump in my throat and I blame the snow.\n\nBonnie" },
-    { from:"Elf Baramicus", subj:"Brodonahue: Little Hero", body:"Boss, Brodonahue was a little hero. Small boy, big heart. Special Ops salutes him.\n\nBaramicus" },
-    { from:"Elf Pepper", subj:"Gift Line: Party Mode", body:"Boss, the wrap line is in party mode. Music on, ribbons flying and a conga line past the sleigh bay.\n\nPepper" },
-    { from:"Chief Reindeer Officer", subj:"Front Seat Still Reserved", body:"Team, the front seat on the sleigh is still reserved for Ninjitsu. Rudolph polished his nose for the occasion.\n\nRudolph out." },
-    { from:"Elf Baramicus", subj:"Porkie Report: Tail Going Mad", body:"Boss, Porkie the sausage dog has not stopped wagging since the door opened. Zoomies confirmed. Biscuit approved. Several biscuits, actually.\n\nBaramicus" },
-    { from:"Elf Pebbles", subj:"Family Together", body:"Boss, the whole family is under one roof again. That is the best present on the list and nobody had to wrap it.\n\nPebbles" },
-    { from:"Elf Bernie", subj:"The Workshop Cheered", body:"Boss, when the news came in the whole workshop cheered. Somebody hit the bell so hard it fell off.\n\nBernie" },
-    { from:"Elf Pepper", subj:"The Boss, Yet Again", body:"Team, the boss is humming carols in the office. In December. I have no notes.\n\nPepper" }
+    { from:"Santa Claus", subj:"Checking the List Twice", body:"Team, I am checking the list twice and then once more. I want to find three nice names every time. Help me out.\n\nSanta" },
+    { from:"Mrs. Claus", subj:"Clean Plates Are Noticed", body:"Dear Team,\n\nA clean plate is a little thank you to whoever cooked. Santa notices and so do I.\n\nMrs. C" },
+    { from:"Elf Bernie", subj:"Ninjitsu: Chore Check", body:"Boss, I will be checking Ninjitsu's chores first thing and again after lunch. A job done without a reminder is worth gold.\n\nBernie" },
+    { from:"Elf Bonnie", subj:"Nuggie: Complaint Counter", body:"Boss, the complaint counter is at zero and I would like to keep it there. Nuggie is doing a nice job so far.\n\nBonnie" },
+    { from:"Elf Baramicus", subj:"Brodonahue: Food Check", body:"Boss, Brodonahue is working on the plate. Vegetables first. Special Ops is on the case.\n\nBaramicus" },
+    { from:"Head Elf Pepper", subj:"Gift Line: Final Inspection", body:"Boss, every gift is in final inspection. The checklist says one thing. Gifts ship when the Nice List holds.\n\nPepper" },
+    { from:"Chief Reindeer Officer", subj:"Sydney Route: Fuelled and Ready", body:"Team, the reindeer are fuelled, the route is mapped and Rudolph is practising his landing lights. We only need the green light.\n\nRudolph out." },
+    { from:"Elf Baramicus", subj:"Porkie Report: Helper Duty", body:"Boss, Porkie the sausage dog is on helper duty. He cleans up the crumbs. Nobody asked him. That is the standard.\n\nBaramicus" },
+    { from:"Elf Pebbles", subj:"Small Things Add Up", body:"Boss, a made bed, a kind word and a thank you. Small things add up to a Nice List.\n\nPebbles" },
+    { from:"Santa Claus", subj:"Say Thank You to Grandma", body:"Team, remind them to say thank you to Grandma. She works harder than a whole shift of elves.\n\nSanta" }
   ],
   ticker: [
-    "<b>ELF BERNIE:</b> Ninjitsu is home. Every bell in the workshop rung.",
-    "<b>MRS. CLAUS:</b> The cookie tin is open. Hot chocolate too.",
-    "<b>ELF PEPPER:</b> The boss is grinning. Extra carrots all round.",
-    "<b>ELF BONNIE:</b> Nuggie did very well with Grandma. Gold star.",
-    "<b>ELF BARAMICUS:</b> Brodonahue was great with Grandma. Little hero.",
-    "<b>ELF PEBBLES:</b> Three good hearts. Welcome home.",
-    "<b>WORKSHOP:</b> Wrap line in party mode.",
-    "<b>SLEIGH:</b> Front seat still reserved for Ninjitsu. Rudolph polished his nose.",
-    "<b>NICE LIST DESK:</b> Everyone safe, home and happy.",
-    "<b>SECURITY:</b> Porkie the sausage dog has the zoomies. Biscuits approved."
+    "<b>SANTA:</b> Home stretch. Stay on the Nice List and the sleigh will come.",
+    "<b>THE RULES:</b> Do what you are asked. No complaining. No fighting. Eat the food. Do the chores. Be nice.",
+    "<b>MRS. CLAUS:</b> Mum and Dad are busy. Be a helper this week.",
+    "<b>ELF BERNIE:</b> Ninjitsu, help without being asked.",
+    "<b>ELF BONNIE:</b> Nuggie, complaint counter at zero. Keep it there.",
+    "<b>ELF BARAMICUS:</b> Brodonahue, clean plate and kind hands.",
+    "<b>ELF PEBBLES:</b> Ups and downs lately. Steady days will finish it well.",
+    "<b>WORKSHOP:</b> All gifts in final inspection.",
+    "<b>SLEIGH:</b> Fuelled and ready. Waiting on the green light.",
+    "<b>SECURITY:</b> Porkie the sausage dog is on crumb duty. Nobody asked him."
   ]
 };
 
@@ -566,7 +566,7 @@ $('nice').innerHTML = CFG.kids.map((k,i)=>`
     <div class="idx"><div class="scale"><i class="mk" id="mk${i}"></i></div><div class="ends"><span>NAUGHTY</span><span>NICE</span></div>
       <div class="cal"><span style="display:flex;align-items:center;gap:6px"><i class="led ${k.watch?'amber':''}"></i> ON THE NICE LIST</span><b id="zn${i}" style="font-size:12px;letter-spacing:.08em">--</b></div></div>
   </div>
-  <div class="rc"><div class="h">This week: cosy and kind</div><ul class="obs up">${k.obs.map(o=>`<li>${o[0]}<span class="pt">+${o[1]}</span></li>`).join('')}</ul></div>
+  <div class="rc"><div class="h">Home stretch: helpful and nice</div><ul class="obs up">${k.obs.map(o=>`<li>${o[0]}<span class="pt">+${o[1]}</span></li>`).join('')}</ul></div>
 </div>`).join('');
 const live=CFG.kids.map(()=>60);
 function swing(){
@@ -697,7 +697,7 @@ document.querySelectorAll('.col').forEach((col,ci)=>{
 });
 
 /* auto-refresh: if the server has a different BUILD than this page, reload with a fresh copy */
-const BUILD="19 DEC 18:53";
+const BUILD="20 DEC 21:09";
 $('build').textContent = BUILD;
 async function chkNew(){
   try{
