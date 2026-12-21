@@ -293,7 +293,7 @@ body.idle{cursor:none}
       <path d="M30 86 L50 82 L70 86" stroke="#f4c95d" stroke-width="2.5" fill="none" stroke-linecap="round"/>
     </svg>
     <div class="brand">
-      <div class="kick">HOME STRETCH &nbsp;|&nbsp; THE FINAL COUNTDOWN TO CHRISTMAS</div>
+      <div class="kick">HOME STRETCH &nbsp;|&nbsp; ANOTHER ROUGH DAY MEANS A HOLD AND REVIEW</div>
       <h1>Santa's Operations Center</h1>
       <div class="sub">Naughty &amp; Nice Division &nbsp;|&nbsp; Family Monitoring Unit &nbsp;|&nbsp; Clearance: Santa Level 9</div>
     </div>
@@ -357,7 +357,7 @@ body.idle{cursor:none}
     <!-- MIDDLE -->
     <section class="col">
       <div class="panel" data-grp="0" data-name="Nice List">
-        <h2><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 12l4 4 6-8"/></svg>Nice List Monitoring<span class="tag"><i class="led amber"></i> HOME STRETCH</span></h2>
+        <h2><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 12l4 4 6-8"/></svg>Nice List Monitoring<span class="tag"><i class="led amber"></i> ONE ON NOTICE</span></h2>
         <div class="body" style="padding-top:4px" id="nice"></div>
       </div>
 
@@ -440,9 +440,9 @@ const CFG = {
       trend:[88,89,90,91,90,92,91,92,93,93,93,91,85,78,52,32,40,54,59,64,46,30,46,60,70,80,86,89,88,90,93,95,91,92], ph:2.1, per:6.3,
       obs:[["Do what Mum, Dad and Grandma ask",5],["Own space, no germ sharing",5],["No complaining or fighting",5],["Eat all the food",4],["Do all the chores",4]] },
     { id:"brody", name:"Brodonahue", age:5, elf:"Baramicus", elfRole:"Special Ops Elf", elfHat:"#1b1b1f",
-      status:["NICE LIST","HOME STRETCH"], watch:false, naughty:false, lo:64, hi:92, score:76.0, gift:92, stage:"Final inspection", eta:"Christmas Eve",
-      trend:[66,70,69,72,71,70,73,72,74,73,74,70,66,62,40,24,32,46,51,56,40,22,32,42,54,64,72,78,86,92,92,93,96,97,94,95], ph:4.0, per:4.4,
-      obs:[["Do what Mum, Dad and Grandma ask",5],["Own space, no germ sharing",5],["No complaining or fighting",5],["Eat all the food",4],["Do all the chores",4]] }
+      status:["NICE LIST","ON NOTICE"], watch:true, naughty:false, lo:48, hi:76, score:56.0, gift:84, stage:"Quality check", eta:"Review if repeated",
+      trend:[66,70,69,72,71,70,73,72,74,73,74,70,66,62,40,24,32,46,51,56,40,22,32,42,54,64,72,78,86,92,92,93,96,97,94,95,80,66], ph:4.0, per:4.4,
+      obs:[["Calm voice, no tantrums",5],["Do what Mum, Dad and Grandma ask",5],["Own space, no germ sharing",4],["No complaining or fighting",4],["Eat the food, do the chores",4]] }
   ],
   calls: [
     { kid:"Brodonahue", n:"1 of 4", subj:"Listening to parents", len:"4 min", out:"Promised to improve" },
@@ -466,6 +466,10 @@ const CFG = {
   reindeer: ["Dasher","Dancer","Prancer","Vixen","Comet","Cupid","Donner","Blitzen","Rudolph"],
   systems: [["Runner wax",97],["Magic dust",95],["Reindeer feed",98],["Navigation",100],["Cookie reserve",93],["Carrot supply",96]],
   messages: [
+    { from:"Santa Claus", subj:"One More Day Like That Means a Hold", time:"6:05 PM", unread:true,
+      body:"Team,\n\nI have heard about the tantrums. I do not like putting anyone on notice this close to Christmas, but I would be fooling nobody if I pretended it did not happen.\n\nHere is the deal. Brodonahue is on notice. If we have another day like today, he goes on hold and the file goes back for review. No more warnings.\n\nHe has shown what he can do. Calm voice. Listen the first time. Do what Mum, Dad and Grandma ask.\n\nNinjitsu and Nuggie, keep going. You are doing well. Do not let a rough day sneak up on you.\n\nSanta" },
+    { from:"Elf Baramicus", subj:"Brodonahue: On Notice", time:"6:00 PM", unread:true,
+      body:"Boss, I have to report the tantrums today. Brodonahue knows it was not his best day. I told him one thing. Tomorrow is a new page, and a calm voice is the way to fill it.\n\nIf we repeat today, I will have to recommend a hold and review. I would rather not.\n\nBaramicus" },
     { from:"Santa Claus", subj:"Operation Healthy Christmas", time:"7:55 AM", unread:true,
       body:"Team,\n\nNew orders from the front office. Nobody misses Christmas because of a sniffle. For the next few days every child stays in their own space. Own spot on the couch, own cup, own towel. Wave from across the room. Air hugs only.\n\nWash those hands. Cough into your elbow. Keep your germs to yourself.\n\nThis is not a punishment. It is how we keep everyone healthy and in one piece for the big day. Stay apart now and we all celebrate together.\n\nSanta" },
     { from:"Mrs. Claus", subj:"Hands, Elbows and Fresh Air", time:"7:50 AM", unread:true,
@@ -488,7 +492,7 @@ const CFG = {
     { from:"Mrs. Claus", subj:"Own Cup, Own Towel", body:"Dear Team,\n\nEach child gets their own cup and their own towel this week. No sharing. I have labelled mine with a snowflake just to be safe.\n\nMrs. C" },
     { from:"Elf Bernie", subj:"Ninjitsu: Chore Check", body:"Boss, I will be checking Ninjitsu's chores first thing and again after lunch. A job done without a reminder is worth gold.\n\nBernie" },
     { from:"Elf Bonnie", subj:"Nuggie: Complaint Counter", body:"Boss, the complaint counter is at zero and I would like to keep it there. Nuggie is doing a nice job so far.\n\nBonnie" },
-    { from:"Elf Baramicus", subj:"Brodonahue: Food Check", body:"Boss, Brodonahue is working on the plate. Vegetables first. Special Ops is on the case.\n\nBaramicus" },
+    { from:"Elf Baramicus", subj:"Brodonahue: Calm Voice Check", body:"Boss, I am listening for a calm voice from Brodonahue. Inside voice, deep breath, then ask. Another day like the last one means a hold and review.\n\nBaramicus" },
     { from:"Head Elf Pepper", subj:"Gift Line: Final Inspection", body:"Boss, every gift is in final inspection. The checklist says one thing. Gifts ship when the Nice List holds.\n\nPepper" },
     { from:"Chief Reindeer Officer", subj:"Sydney Route: Fuelled and Ready", body:"Team, the reindeer are fuelled, the route is mapped and Rudolph is practising his landing lights. We only need the green light.\n\nRudolph out." },
     { from:"Elf Baramicus", subj:"Porkie Report: Helper Duty", body:"Boss, Porkie the sausage dog is on helper duty. He cleans up the crumbs. Nobody asked him. That is the standard.\n\nBaramicus" },
@@ -496,13 +500,13 @@ const CFG = {
     { from:"Santa Claus", subj:"Say Thank You to Grandma", body:"Team, remind them to say thank you to Grandma. She works harder than a whole shift of elves.\n\nSanta" }
   ],
   ticker: [
-    "<b>SANTA:</b> Home stretch. Stay on the Nice List and the sleigh will come.",
+    "<b>SANTA:</b> Brodonahue is on notice. Another day like today means a hold and review. Everyone else, keep it up.",
     "<b>THE RULES:</b> Do what you are asked. No complaining. No fighting. Eat the food. Do the chores. Be nice.",
     "<b>HEALTH DESK:</b> Own space. Own cup. Wash hands. Air hugs only. Keep everyone well for Christmas.",
     "<b>MRS. CLAUS:</b> Mum and Dad are busy. Be a helper this week.",
     "<b>ELF BERNIE:</b> Ninjitsu, help without being asked.",
     "<b>ELF BONNIE:</b> Nuggie, complaint counter at zero. Keep it there.",
-    "<b>ELF BARAMICUS:</b> Brodonahue, clean plate and kind hands.",
+    "<b>ELF BARAMICUS:</b> Brodonahue, calm voice, listening ears. One more rough day means a hold.",
     "<b>ELF PEBBLES:</b> Ups and downs lately. Steady days will finish it well.",
     "<b>WORKSHOP:</b> All gifts in final inspection. Elves washing hands every hour.",
     "<b>SLEIGH:</b> Fuelled and ready. Waiting on the green light.",
@@ -703,7 +707,7 @@ document.querySelectorAll('.col').forEach((col,ci)=>{
 });
 
 /* auto-refresh: if the server has a different BUILD than this page, reload with a fresh copy */
-const BUILD="21 DEC 17:57";
+const BUILD="21 DEC 17:58";
 $('build').textContent = BUILD;
 async function chkNew(){
   try{
