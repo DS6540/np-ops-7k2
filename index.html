@@ -450,7 +450,8 @@ const CFG = {
     { kid:"Ninjitsu", n:"1 of 1", subj:"Fighting with brothers", len:"4 min", out:"Sorry said, mood unchanged" },
     { kid:"Nuggie", n:"1 of 1", subj:"Fighting with siblings", len:"3 min", out:"Warning noted" },
     { kid:"Brodonahue", n:"3 of 4", subj:"General good behaviour", len:"5 min", out:"Elf follow-up assigned" },
-    { kid:"Brodonahue", n:"4 of 4", subj:"Fighting again at bedtime", len:"6 min", out:"Placed on naughty list" }
+    { kid:"Brodonahue", n:"4 of 4", subj:"Fighting again at bedtime", len:"6 min", out:"Placed on naughty list" },
+    { kid:"Brodonahue", n:"5 of 5", subj:"Tantrums", len:"5 min", out:"Calm voice requested" }
   ],
   tradition: [
     ["Catholic household: Christmas Eve is the big night", "24 DEC", true],
@@ -702,7 +703,7 @@ document.querySelectorAll('.col').forEach((col,ci)=>{
 });
 
 /* auto-refresh: if the server has a different BUILD than this page, reload with a fresh copy */
-const BUILD="21 DEC 08:00";
+const BUILD="21 DEC 17:57";
 $('build').textContent = BUILD;
 async function chkNew(){
   try{
