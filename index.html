@@ -293,15 +293,15 @@ body.idle{cursor:none}
       <path d="M30 86 L50 82 L70 86" stroke="#f4c95d" stroke-width="2.5" fill="none" stroke-linecap="round"/>
     </svg>
     <div class="brand">
-      <div class="kick">CHRISTMAS CELEBRATION &nbsp;|&nbsp; BIG KIDS LOOK AFTER LITTLE ONES</div>
+      <div class="kick">SANTA HAS COME &nbsp;|&nbsp; KEEP IT NICE ALL YEAR</div>
       <h1>Santa's Operations Center</h1>
       <div class="sub">Naughty &amp; Nice Division &nbsp;|&nbsp; Family Monitoring Unit &nbsp;|&nbsp; Clearance: Santa Level 9</div>
     </div>
     <div class="clock">
       <div class="dt"><div class="d" id="dateStr"></div><div class="t" id="timeStr"></div></div>
       <div class="count">
-        <div class="n"><span id="days">--</span><small>DAYS</small></div>
-        <div class="lbl" style="color:#ffd9de;letter-spacing:.2em">Until Christmas</div>
+        <div class="n"><span id="days">--</span><small id="dsm">DAYS</small></div>
+        <div class="lbl" id="dlbl" style="color:#ffd9de;letter-spacing:.2em">Until Christmas</div>
         <div class="hms" id="hms">--:--:--</div>
       </div>
     </div>
@@ -318,7 +318,7 @@ body.idle{cursor:none}
               <div class="fam" id="famName"></div>
               <div class="mon" id="monLine"></div>
               <div class="addr" id="addr"></div>
-              <div class="file">ASSIGNED ELF TEAM: 3 &nbsp;|&nbsp; PRIORITY: HIGH</div>
+              <div class="file">ASSIGNED ELF TEAM: 3 &nbsp;|&nbsp; PRIORITY: ALL YEAR</div>
             </div>
             <div class="ring">
               <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" stroke="rgba(0,0,0,.4)" stroke-width="10" fill="none"/>
@@ -328,7 +328,7 @@ body.idle{cursor:none}
           </div>
           <div class="msn">
             <div><span class="lbl">Assignment</span><b><i class="led"></i> ACTIVE</b></div>
-            <div><span class="lbl">Mission Status</span><b style="color:var(--amber)">FINAL CHECK</b></div>
+            <div><span class="lbl">Mission Status</span><b style="color:var(--ok)">DELIVERED</b></div>
             <div><span class="lbl">Next Report</span><b id="nextRep">--:--</b></div>
           </div>
           <div class="elves" id="elves"></div>
@@ -336,7 +336,7 @@ body.idle{cursor:none}
       </div>
 
       <div class="panel" data-grp="1" data-name="Gift Meters">
-        <h2><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="9" width="18" height="12" rx="1"/><path d="M12 9v12M3 13h18M12 9C9 9 7 7 8.5 5.5S12 6 12 9c0-3 2-4.5 3.5-3.5S15 9 12 9z"/></svg>Gift Preparation Meter<span class="tag">WORKSHOP LINE 7</span></h2>
+        <h2><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="9" width="18" height="12" rx="1"/><path d="M12 9v12M3 13h18M12 9C9 9 7 7 8.5 5.5S12 6 12 9c0-3 2-4.5 3.5-3.5S15 9 12 9z"/></svg>Gift Delivery Report<span class="tag">DELIVERED</span></h2>
         <div class="body" id="gifts"></div>
       </div>
 
@@ -357,7 +357,7 @@ body.idle{cursor:none}
     <!-- MIDDLE -->
     <section class="col">
       <div class="panel" data-grp="0" data-name="Nice List">
-        <h2><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 12l4 4 6-8"/></svg>Nice List Monitoring<span class="tag"><i class="led"></i> ALL ON THE NICE LIST</span></h2>
+        <h2><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 12l4 4 6-8"/></svg>Nice List Monitoring<span class="tag"><i class="led"></i> NICE LIST ALL YEAR</span></h2>
         <div class="body" style="padding-top:4px" id="nice"></div>
       </div>
 
@@ -385,7 +385,7 @@ body.idle{cursor:none}
       </div>
 
       <div class="panel" data-grp="1" data-name="Sleigh Tracker">
-        <h2><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 12l6-6"/></svg>Sleigh Tracker &amp; Route<span class="tag">TEST FLIGHT</span></h2>
+        <h2><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 12l6-6"/></svg>Sleigh Tracker &amp; Route<span class="tag">MISSION COMPLETE</span></h2>
         <div class="body">
           <div class="radar">
             <svg viewBox="0 0 200 200">
@@ -400,12 +400,12 @@ body.idle{cursor:none}
               <text x="100" y="98" font-size="9" fill="#9fd2b8" text-anchor="middle" font-family="Barlow Condensed,Arial">N. POLE</text>
             </svg>
             <div class="kv">
-              <div><span>Delivery Zone</span><b>1 - Sydney AU</b></div>
-              <div><span>Entry Point</span><b>TBD - recently renovated</b></div>
-              <div><span>Guard Dog</span><b>Porkie (sausage dog)</b></div>
-              <div><span>ETA</span><b>Night of 24 Dec (classified)</b></div>
-              <div><span>Cookies + Milk</span><b>Due before bedtime</b></div>
-              <div><span>Rudolph's Carrots</span><b>Requested</b></div>
+              <div><span>Delivery Zone</span><b>1 - Sydney AU: DONE</b></div>
+              <div><span>Entry Point</span><b>Cleared, house intact</b></div>
+              <div><span>Guard Dog</span><b>Porkie (stood down)</b></div>
+              <div><span>Status</span><b>Delivered overnight</b></div>
+              <div><span>Cookies + Milk</span><b>Eaten, thank you</b></div>
+              <div><span>Rudolph's Carrots</span><b>Delivered, approved</b></div>
             </div>
           </div>
           <div class="sys" id="sys"></div>
@@ -432,17 +432,17 @@ const CFG = {
   address: ["Sydney NSW", "Australia"],
   kids: [
     { id:"nina", name:"Ninjitsu", age:9, elf:"Bernie", elfRole:"Senior Field Elf", elfHat:"#c8102e",
-      status:["NICE LIST","BIG KID DUTY"], watch:false, naughty:false, lo:70, hi:96, score:84.0, gift:96, stage:"Sleigh loading", eta:"Tonight, if still nice",
-      trend:[92,93,92,94,95,94,95,96,95,96,96,94,88,80,55,36,44,58,63,68,52,34,48,62,72,82,88,91,92,94,96,97,94,95,96,97], ph:0, per:5.2,
-      obs:[["Look after the little ones",5],["Include them, share and take turns",5],["Be kind and patient",4],["Do what the adults ask, first time",4],["Say thank you and mean it",4]] },
+      status:["NICE LIST","ALL YEAR"], watch:false, naughty:false, lo:72, hi:97, score:88.0, gift:100, stage:"Delivered", eta:"Christmas morning",
+      trend:[92,93,92,94,95,94,95,96,95,96,96,94,88,80,55,36,44,58,63,68,52,34,48,62,72,82,88,91,92,94,96,97,94,95,96,97,97,98], ph:0, per:5.2,
+      obs:[["Be resilient when things go wrong",5],["Be kind to your brothers",4],["Do what the adults ask",4],["Help around the house",4],["Say thank you and mean it",4]] },
     { id:"adrian", name:"Nuggie", age:8, elf:"Bonnie", elfRole:"Field Elf", elfHat:"#c8102e",
-      status:["NICE LIST","BIG KID DUTY"], watch:false, naughty:false, lo:68, hi:95, score:82.0, gift:95, stage:"Sleigh loading", eta:"Tonight, if still nice",
-      trend:[88,89,90,91,90,92,91,92,93,93,93,91,85,78,52,32,40,54,59,64,46,30,46,60,70,80,86,89,88,90,93,95,91,92,94,95], ph:2.1, per:6.3,
-      obs:[["Look after the little ones",5],["Include them, share and take turns",5],["Be kind and patient",4],["Do what the adults ask, first time",4],["Say thank you and mean it",4]] },
+      status:["NICE LIST","ALL YEAR"], watch:false, naughty:false, lo:70, hi:96, score:86.0, gift:100, stage:"Delivered", eta:"Christmas morning",
+      trend:[88,89,90,91,90,92,91,92,93,93,93,91,85,78,52,32,40,54,59,64,46,30,46,60,70,80,86,89,88,90,93,95,91,92,94,95,95,96], ph:2.1, per:6.3,
+      obs:[["Sleep through the night in your own bed",5],["Be kind to your siblings",4],["Do what the adults ask",4],["Help around the house",4],["Say thank you and mean it",4]] },
     { id:"brody", name:"Brodonahue", age:5, elf:"Baramicus", elfRole:"Special Ops Elf", elfHat:"#1b1b1f",
-      status:["NICE LIST","BEST BEHAVIOUR"], watch:false, naughty:false, lo:62, hi:90, score:76.0, gift:92, stage:"Sleigh loading", eta:"Tonight, if still nice",
-      trend:[66,70,69,72,71,70,73,72,74,73,74,70,66,62,40,24,32,46,51,56,40,22,32,42,54,64,72,78,86,92,92,93,96,97,94,95,80,66,74,84], ph:4.0, per:4.4,
-      obs:[["Listen to the big kids and the adults",5],["Inside voice, all day",5],["Share and take turns",4],["Do what the adults ask, first time",4],["Say thank you and mean it",4]] }
+      status:["NICE LIST","ALL YEAR"], watch:false, naughty:false, lo:66, hi:93, score:82.0, gift:100, stage:"Delivered", eta:"Christmas morning",
+      trend:[66,70,69,72,71,70,73,72,74,73,74,70,66,62,40,24,32,46,51,56,40,22,32,42,54,64,72,78,86,92,92,93,96,97,94,95,80,66,74,84,88,90], ph:4.0, per:4.4,
+      obs:[["Listen and do what Mum, Dad and Grandma say",5],["Inside voice",4],["Be kind to your siblings",4],["Help around the house",4],["Say thank you and mean it",4]] }
   ],
   calls: [
     { kid:"Brodonahue", n:"1 of 4", subj:"Listening to parents", len:"4 min", out:"Promised to improve" },
@@ -461,50 +461,52 @@ const CFG = {
     ["Dessert: Tio Mario in charge this year", "ASSIGNED", true],
     ["Cousins Averie and Eggle (Huevito) on Santa's radar", "24 DEC", true],
     ["American tradition: Christmas cookies for Santa", "24 DEC", true],
-    ["Santa delivery to Sydney (Zone 1)", "FINAL CHECK", false],
-    ["Christmas Day family time", "25 DEC", true]
+    ["Santa delivery to Sydney (Zone 1)", "DELIVERED", true],
+    ["Christmas Day family time", "TODAY", true]
   ],
   reindeer: ["Dasher","Dancer","Prancer","Vixen","Comet","Cupid","Donner","Blitzen","Rudolph"],
-  systems: [["Runner wax",99],["Magic dust",98],["Reindeer feed",98],["Navigation",100],["Cookie reserve",90],["Carrot supply",95]],
+  systems: [["Runner wax",71],["Magic dust",34],["Reindeer feed",52],["Navigation",100],["Cookie reserve",9],["Carrot supply",18]],
   messages: [
-    { from:"Santa Claus", subj:"Big Kids on Duty", time:"3:00 PM", unread:true,
-      body:"Team,\n\nI hear the whole crew is together. Cousins, aunts, uncles and everyone in between. That is a big, happy Christmas and I am delighted.\n\nHere is the job for the big kids. Look after the little ones. Include them. Share. Take turns. Be patient, even when it is hard. A big kid who looks after a little one is the best kind of nice there is.\n\nThe list is not closed. I still have the pen and the sleigh is not gone yet. Anyone who stops being kind, fights or ignores the adults can slide to the Naughty List before I leave.\n\nBig kids, show me what you are made of.\n\nSanta" },
-    { from:"Mrs. Claus", subj:"A Big Crowd, Big Hearts", time:"2:55 PM", unread:true,
-      body:"Dear Team,\n\nWhat a wonderful crowd. Please remind the children that it is a lot of people and a lot of noise and the little ones need a hand to feel safe and included.\n\nAnd a thank you to the aunts and uncles who made the trip. The cookie tin is full for everyone.\n\nWith love,\nMrs. C" },
-    { from:"Elf Bernie", subj:"Ninjitsu: Big Kid Duty", time:"2:50 PM", unread:true,
-      body:"Boss, Ninjitsu has big kid duty. Look after the little ones, include them and be patient. She is on the Nice List and the best way to stay there is to be the kind of big kid the little ones look up to. I will have eyes on her all afternoon.\n\nBernie" },
-    { from:"Elf Bonnie", subj:"Nuggie: Big Kid Duty", time:"2:45 PM", unread:false,
-      body:"Boss, Nuggie has big kid duty too. Take turns, share and watch out for the little ones. He is great when he puts his mind to it. I know he can be a hero today.\n\nBonnie" },
-    { from:"Elf Baramicus", subj:"Brodonahue: Best Behaviour", time:"2:40 PM", unread:false,
-      body:"Boss, Brodonahue is on his best behaviour. Listen to the big kids and the adults, use an inside voice and take turns. It is a big party and he is one of the little ones, so he gets to be looked after as long as he behaves.\n\nBaramicus" },
-    { from:"Head Elf Pepper", subj:"Sleigh Bay: Full and Humming", time:"2:35 PM", unread:false,
-      body:"Boss, the sleigh bay is full and humming. We have a lot of stops tonight and a lot of wrapped gifts for a big crowd. Waiting on your final word.\n\nPepper" },
-    { from:"Elf Pebbles", subj:"Kindness Is Catching", time:"2:30 PM", unread:false,
-      body:"Boss,\n\nKindness is catching. When a big kid helps a little one, the little one helps the next. That is how a house full of people becomes a happy one.\n\nPebbles" }
+    { from:"Santa Claus", subj:"Mission Accomplished: Santa Has Come", time:"7:15 AM", unread:true,
+      body:"Team,\n\nIt is done. Every stop made, every gift delivered and every cookie eaten. Thank you all. It was the biggest night of the year and you ran it like clockwork.\n\nA word on the Nice List. It does not close on Christmas. It is a seat that stays open all year and I will be checking on it, every day, from the North Pole.\n\nThe three main things for the year ahead. Ninjitsu, be resilient when things go wrong. Nuggie, sleep through the night in your own bed. Brodonahue, listen and do what Mum, Dad and Grandma say.\n\nKeep those three and all three names stay on the list for good.\n\nMerry Christmas.\n\nSanta" },
+    { from:"Mrs. Claus", subj:"Packing for the Pole", time:"7:10 AM", unread:true,
+      body:"Dear Team,\n\nThe elves are finishing breakfast, saying thank you and packing up. They are still with the family for today and will head back to the North Pole soon.\n\nPlease tell the children that the elves will miss them and are always only a message away. The dashboard stays on all year.\n\nMerry Christmas, my loves.\n\nMrs. C" },
+    { from:"Elf Bernie", subj:"Ninjitsu: Resilience, All Year", time:"7:05 AM", unread:true,
+      body:"Boss, my parting mission for Ninjitsu is resilience. When something goes wrong, take a breath and try again. She has shown she can. Now it is about doing it every day, all year.\n\nBernie" },
+    { from:"Elf Bonnie", subj:"Nuggie: Sleep Through the Night", time:"7:00 AM", unread:false,
+      body:"Boss, Nuggie's big goal for the year is to sleep through the night in his own bed. Rested kids are happy kids and a rested Nuggie is a mighty fine Nuggie.\n\nBonnie" },
+    { from:"Elf Baramicus", subj:"Brodonahue: Listen and Do", time:"6:55 AM", unread:false,
+      body:"Boss, Brodonahue's goal is simple. Listen and do what Mum, Dad and Grandma say. First time. The inside voice helps too. Special Ops is retiring to the Pole but my eyes are still on you.\n\nBaramicus" },
+    { from:"Head Elf Pepper", subj:"Workshop: Closed for the Holidays", time:"6:50 AM", unread:false,
+      body:"Boss, the workshop is closed for the holidays. Sleigh is back in the barn and the elves are on a very well earned rest. Back in January to start planning next Christmas.\n\nPepper" },
+    { from:"Chief Reindeer Officer", subj:"Landing Report: All Safe", time:"6:45 AM", unread:false,
+      body:"Team, all nine reindeer are home safe and sound. The carrots in Sydney were excellent. Rudolph asks me to say thank you and that his nose is finally resting.\n\nRudolph out." },
+    { from:"Elf Pebbles", subj:"The Line Keeps Moving", time:"6:40 AM", unread:false,
+      body:"Boss,\n\nThe line went up and down this year and it came back up every time. It moves both ways all year long. A small good choice each day is how it stays high.\n\nMerry Christmas.\n\nPebbles" }
   ],
   pool: [
-    { from:"Santa Claus", subj:"Little Ones Notice Everything", body:"Team, little ones copy the big kids. Every kind thing a big kid does gets copied three times. Make it count.\n\nSanta" },
-    { from:"Mrs. Claus", subj:"Include Everyone", body:"Dear Team,\n\nPlease make sure no child is left on the edge of the game. Everyone plays. Everyone gets a turn.\n\nMrs. C" },
-    { from:"Elf Bernie", subj:"Ninjitsu: Patient Moment Noted", body:"Boss, Ninjitsu was patient with a little one just now. Into the file it goes.\n\nBernie" },
-    { from:"Elf Bonnie", subj:"Nuggie: Sharing Noted", body:"Boss, Nuggie shared and took turns just now. Nobody asked him. That is a big kid move.\n\nBonnie" },
-    { from:"Elf Baramicus", subj:"Brodonahue: Inside Voice", body:"Boss, Brodonahue is keeping the inside voice in a very loud house. Special Ops is impressed.\n\nBaramicus" },
-    { from:"Head Elf Pepper", subj:"Gift Line: Loaded", body:"Boss, every gift is wrapped, tagged and loaded. Ready when you are.\n\nPepper" },
-    { from:"Chief Reindeer Officer", subj:"Reindeer: Raring to Go", body:"Team, the reindeer have been stamping since lunch. Rudolph's nose is at full brightness. Awaiting the green light.\n\nRudolph out." },
-    { from:"Elf Baramicus", subj:"Porkie Report: Crowd Control", body:"Boss, Porkie the sausage dog is working the crowd. Many pats. Many biscuits. Zero complaints.\n\nBaramicus" },
-    { from:"Elf Pebbles", subj:"Tiny Kindnesses", body:"Boss, holding a hand, sharing a toy, a kind word. Tiny kindnesses win the Nice List.\n\nPebbles" },
-    { from:"Santa Claus", subj:"Thank the Grown-Ups", body:"Team, remind them to thank the aunts, uncles and everyone who cooked and travelled. A good thank you goes a long way with me.\n\nSanta" }
+    { from:"Santa Claus", subj:"Back at the Pole", body:"Team, I am home with my feet up and a mince pie. The Nice List is on my desk and I am keeping an eye on it all year.\n\nSanta" },
+    { from:"Mrs. Claus", subj:"Elf Packing List", body:"Dear Team,\n\nPassports, hats, spare bells and one very large bag of leftover cookies. The elves are almost ready to fly home.\n\nMrs. C" },
+    { from:"Elf Bernie", subj:"Goodbye Hugs", body:"Boss, goodbye hugs for Ninjitsu when the time comes. I will be back in my file cabinet at the Pole, listening for good news.\n\nBernie" },
+    { from:"Elf Bonnie", subj:"Goodnight Plan", body:"Boss, goodnight plan for Nuggie. Own bed, lights out, sleep till morning. Easy, if you stick to it.\n\nBonnie" },
+    { from:"Elf Baramicus", subj:"Porkie Report: Midnight Visitor", body:"Boss, Porkie the sausage dog reports one visitor overnight. Red suit. Beard. Smelled of cookies. Biscuit approved and no barking.\n\nBaramicus" },
+    { from:"Head Elf Pepper", subj:"Thank You, Team", body:"Boss, I want to say thank you to every elf. It was a big year. Time for a very long nap.\n\nPepper" },
+    { from:"Chief Reindeer Officer", subj:"Reindeer: Resting", body:"Team, the reindeer are resting and eating hay. Dasher has not stopped talking about the roofs in Sydney.\n\nRudolph out." },
+    { from:"Elf Baramicus", subj:"Brodonahue: Parting Tip", body:"Boss, parting tip for Brodonahue. When Mum, Dad or Grandma ask, ears on and do it. That is the whole trick.\n\nBaramicus" },
+    { from:"Elf Pebbles", subj:"See You All Year", body:"Boss, the dashboard stays on all year. The elves are only a message away. Be nice and we will know.\n\nPebbles" },
+    { from:"Santa Claus", subj:"Merry Christmas, All of You", body:"Team, merry Christmas to the best family on the route. I am proud of all three. Keep going.\n\nSanta" }
   ],
   ticker: [
-    "<b>SANTA:</b> Big kids look after little ones. The list is open until the sleigh leaves.",
-    "<b>MRS. CLAUS:</b> Big crowd, big hearts. Include everyone.",
-    "<b>ELF BERNIE:</b> Ninjitsu on big kid duty.",
-    "<b>ELF BONNIE:</b> Nuggie on big kid duty. Take turns and share.",
-    "<b>ELF BARAMICUS:</b> Brodonahue on best behaviour. Inside voice.",
-    "<b>ELF PEBBLES:</b> Kindness is catching.",
-    "<b>WORKSHOP:</b> All gifts wrapped, tagged and loaded.",
-    "<b>SLEIGH:</b> Full and humming. Reindeer raring to go.",
-    "<b>NICE LIST DESK:</b> Everyone nice, for now. The pen is out.",
-    "<b>SECURITY:</b> Porkie the sausage dog working the crowd."
+    "<b>SANTA:</b> Mission accomplished. Santa has come. Merry Christmas.",
+    "<b>NICE LIST:</b> Open all year. Santa is checking from the North Pole.",
+    "<b>ELF BERNIE:</b> Ninjitsu, be resilient. Every day.",
+    "<b>ELF BONNIE:</b> Nuggie, sleep through the night in your own bed.",
+    "<b>ELF BARAMICUS:</b> Brodonahue, listen and do what Mum, Dad and Grandma say.",
+    "<b>MRS. CLAUS:</b> Elves finishing breakfast. Heading home to the Pole soon.",
+    "<b>WORKSHOP:</b> Closed for the holidays. Back in January.",
+    "<b>SLEIGH:</b> Back in the barn. All nine reindeer safe and resting.",
+    "<b>ELF PEBBLES:</b> The line moves both ways. Keep it climbing.",
+    "<b>SECURITY:</b> Porkie the sausage dog reports one visitor in red. Biscuit approved."
   ]
 };
 
@@ -542,12 +544,14 @@ function tickClock(){
   $('dateStr').textContent=fDate.format(now);
   $('timeStr').textContent=fTime.format(now).replace(/\s?(AEDT|AEST|GMT\+\d+)/,m=>' '+m.trim());
   const n=sydNow(); let y=n.getFullYear();
+  const isXmas=(n.getMonth()===11&&n.getDate()===25);
   let target=new Date(y,11,25,0,0,0);
-  if(n>=new Date(y,11,26)) target=new Date(y+1,11,25,0,0,0);
+  if(n>=new Date(y,11,25)) target=new Date(y+1,11,25,0,0,0);
   const diff=target-n;
-  if(diff<=0 || (n.getMonth()===11&&n.getDate()===25)){ $('days').textContent="0"; $('hms').textContent="IT'S CHRISTMAS!"; }
+  if(isXmas){ $('days').textContent="25"; $('dsm').textContent="DEC"; $('dlbl').textContent="Merry Christmas"; $('hms').textContent="SANTA HAS COME"; }
   else{
-    $('days').textContent=Math.ceil(diff/864e5);
+    $('days').textContent=Math.ceil(diff/864e5); $('dsm').textContent="DAYS";
+    $('dlbl').textContent=(n.getMonth()===11&&n.getDate()>25)||n.getMonth()<11?"Until next Christmas":"Until Christmas";
     const s=Math.floor(diff/1000); $('hms').textContent=pad(Math.floor(s/3600)%24)+":"+pad(Math.floor(s/60)%60)+":"+pad(s%60);
   }
   const nm=60-n.getMinutes(); $('nextRep').textContent=pad(n.getHours()+1>23?0:n.getHours()+1)+":00";
@@ -556,7 +560,7 @@ setInterval(tickClock,1000); tickClock();
 
 /* ============ elves ============ */
 function elfSvg(c){return `<svg viewBox="0 0 48 48"><path d="M10 48 Q10 43 24 42 Q38 43 38 48Z" fill="${c}" stroke="#777" stroke-width=".6"/><path d="M8 28 L24 3 L40 28 Z" fill="${c}" stroke="#777" stroke-width=".6"/><rect x="6" y="26" width="36" height="6" rx="3" fill="#fff"/><circle cx="24" cy="4" r="3.5" fill="#f4c95d"/><circle cx="24" cy="38" r="9" fill="#ffd9b3"/><circle cx="21" cy="37" r="1.3" fill="#3b2412"/><circle cx="27" cy="37" r="1.3" fill="#3b2412"/><path d="M20 41 Q24 44 28 41" stroke="#b5483a" stroke-width="1.4" fill="none" stroke-linecap="round"/><path d="M14 36 L9 33 L14 40Z M34 36 L39 33 L34 40Z" fill="#ffd9b3"/></svg>`;}
-$('elves').innerHTML = CFG.kids.map((k,i)=>`<div class="elf">${elfSvg(k.elfHat)}<div><div class="nm">${k.elf}</div><div class="rl">${k.elfRole} - assigned to ${k.name}</div></div><div class="st"><i class="led"></i> ON DUTY<em id="ck${i}">CHECK-IN 0s</em></div></div>`).join('');
+$('elves').innerHTML = CFG.kids.map((k,i)=>`<div class="elf">${elfSvg(k.elfHat)}<div><div class="nm">${k.elf}</div><div class="rl">${k.elfRole} - assigned to ${k.name}</div></div><div class="st"><i class="led amber"></i> HOME SOON<em id="ck${i}">CHECK-IN 0s</em></div></div>`).join('');
 const ck=CFG.kids.map(()=>Math.floor(Math.random()*40));
 setInterval(()=>{ck.forEach((v,i)=>{ck[i]=v+1; if(ck[i]>45+Math.random()*30) ck[i]=0; $('ck'+i).textContent='CHECK-IN '+ck[i]+'s';});},1000);
 
@@ -570,7 +574,7 @@ $('nice').innerHTML = CFG.kids.map((k,i)=>`
     <div class="idx"><div class="scale"><i class="mk" id="mk${i}"></i></div><div class="ends"><span>NAUGHTY</span><span>NICE</span></div>
       <div class="cal"><span style="display:flex;align-items:center;gap:6px"><i class="led ${k.watch?'amber':''}"></i> ON THE NICE LIST</span><b id="zn${i}" style="font-size:12px;letter-spacing:.08em">--</b></div></div>
   </div>
-  <div class="rc"><div class="h">Christmas celebration</div><ul class="obs up">${k.obs.map(o=>`<li>${o[0]}<span class="pt">+${o[1]}</span></li>`).join('')}</ul></div>
+  <div class="rc"><div class="h">Nice all year: the main thing</div><ul class="obs up">${k.obs.map(o=>`<li>${o[0]}<span class="pt">+${o[1]}</span></li>`).join('')}</ul></div>
 </div>`).join('');
 const live=CFG.kids.map(()=>60);
 function swing(){
@@ -610,7 +614,7 @@ $('gifts').innerHTML = CFG.kids.map(k=>{
   const cur=Math.min(5,Math.floor(k.gift/(100/6)));
   const lab=STAGES.map((s,i)=>`<span class="${i===cur?'on':''}">${s}</span>`).join('');
   return `<div class="gift"><div class="top"><b>${k.name}</b><span class="pc">${k.gift}%</span></div><div class="segs">${seg}</div><div class="segl">${lab}</div>
-  <div class="meta"><span>Stage: ${k.stage}${k.naughty?' <span class="hold">- ON HOLD</span>':(k.watch?' <span class="hold">- ON WARNING</span>':'')}</span><span>Release: ${k.eta}</span></div></div>`;}).join('');
+  <div class="meta"><span>Stage: ${k.stage}${k.naughty?' <span class="hold">- ON HOLD</span>':(k.watch?' <span class="hold">- ON WARNING</span>':'')}</span><span>Delivered: ${k.eta}</span></div></div>`;}).join('');
 
 /* ============ tradition ============ */
 $('trad').innerHTML = CFG.tradition.map(t=>`<li><div class="bx ${t[2]?'':'off'}">${t[2]?'<svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>':''}</div><span>${t[0]}</span><span class="dt2">${t[1]}</span></li>`).join('');
@@ -701,7 +705,7 @@ document.querySelectorAll('.col').forEach((col,ci)=>{
 });
 
 /* auto-refresh: if the server has a different BUILD than this page, reload with a fresh copy */
-const BUILD="24 DEC 14:50";
+const BUILD="25 DEC 07:24";
 $('build').textContent = BUILD;
 async function chkNew(){
   try{
