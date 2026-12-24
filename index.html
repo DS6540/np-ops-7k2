@@ -293,7 +293,7 @@ body.idle{cursor:none}
       <path d="M30 86 L50 82 L70 86" stroke="#f4c95d" stroke-width="2.5" fill="none" stroke-linecap="round"/>
     </svg>
     <div class="brand">
-      <div class="kick">FAMILY DAY &nbsp;|&nbsp; NICE LIST, FOR NOW</div>
+      <div class="kick">CHRISTMAS CELEBRATION &nbsp;|&nbsp; BIG KIDS LOOK AFTER LITTLE ONES</div>
       <h1>Santa's Operations Center</h1>
       <div class="sub">Naughty &amp; Nice Division &nbsp;|&nbsp; Family Monitoring Unit &nbsp;|&nbsp; Clearance: Santa Level 9</div>
     </div>
@@ -432,17 +432,17 @@ const CFG = {
   address: ["Sydney NSW", "Australia"],
   kids: [
     { id:"nina", name:"Ninjitsu", age:9, elf:"Bernie", elfRole:"Senior Field Elf", elfHat:"#c8102e",
-      status:["NICE LIST","FAMILY DAY"], watch:false, naughty:false, lo:70, hi:96, score:84.0, gift:96, stage:"Sleigh loading", eta:"Tonight, if still nice",
+      status:["NICE LIST","BIG KID DUTY"], watch:false, naughty:false, lo:70, hi:96, score:84.0, gift:96, stage:"Sleigh loading", eta:"Tonight, if still nice",
       trend:[92,93,92,94,95,94,95,96,95,96,96,94,88,80,55,36,44,58,63,68,52,34,48,62,72,82,88,91,92,94,96,97,94,95,96,97], ph:0, per:5.2,
-      obs:[["Help set up, serve and clean up",5],["Do what the adults ask, first time",5],["No complaining, no fighting",4],["Be kind and welcoming to family",4],["Say thank you and mean it",4]] },
+      obs:[["Look after the little ones",5],["Include them, share and take turns",5],["Be kind and patient",4],["Do what the adults ask, first time",4],["Say thank you and mean it",4]] },
     { id:"adrian", name:"Nuggie", age:8, elf:"Bonnie", elfRole:"Field Elf", elfHat:"#c8102e",
-      status:["NICE LIST","FAMILY DAY"], watch:false, naughty:false, lo:68, hi:95, score:82.0, gift:95, stage:"Sleigh loading", eta:"Tonight, if still nice",
+      status:["NICE LIST","BIG KID DUTY"], watch:false, naughty:false, lo:68, hi:95, score:82.0, gift:95, stage:"Sleigh loading", eta:"Tonight, if still nice",
       trend:[88,89,90,91,90,92,91,92,93,93,93,91,85,78,52,32,40,54,59,64,46,30,46,60,70,80,86,89,88,90,93,95,91,92,94,95], ph:2.1, per:6.3,
-      obs:[["Help set up, serve and clean up",5],["Do what the adults ask, first time",5],["No complaining, no fighting",4],["Be kind and welcoming to family",4],["Say thank you and mean it",4]] },
+      obs:[["Look after the little ones",5],["Include them, share and take turns",5],["Be kind and patient",4],["Do what the adults ask, first time",4],["Say thank you and mean it",4]] },
     { id:"brody", name:"Brodonahue", age:5, elf:"Baramicus", elfRole:"Special Ops Elf", elfHat:"#1b1b1f",
-      status:["NICE LIST","FAMILY DAY"], watch:false, naughty:false, lo:62, hi:90, score:76.0, gift:92, stage:"Sleigh loading", eta:"Tonight, if still nice",
+      status:["NICE LIST","BEST BEHAVIOUR"], watch:false, naughty:false, lo:62, hi:90, score:76.0, gift:92, stage:"Sleigh loading", eta:"Tonight, if still nice",
       trend:[66,70,69,72,71,70,73,72,74,73,74,70,66,62,40,24,32,46,51,56,40,22,32,42,54,64,72,78,86,92,92,93,96,97,94,95,80,66,74,84], ph:4.0, per:4.4,
-      obs:[["Help set up, serve and clean up",5],["Do what the adults ask, first time",5],["Inside voice, all day",4],["Be kind and welcoming to family",4],["Say thank you and mean it",4]] }
+      obs:[["Listen to the big kids and the adults",5],["Inside voice, all day",5],["Share and take turns",4],["Do what the adults ask, first time",4],["Say thank you and mean it",4]] }
   ],
   calls: [
     { kid:"Brodonahue", n:"1 of 4", subj:"Listening to parents", len:"4 min", out:"Promised to improve" },
@@ -467,44 +467,44 @@ const CFG = {
   reindeer: ["Dasher","Dancer","Prancer","Vixen","Comet","Cupid","Donner","Blitzen","Rudolph"],
   systems: [["Runner wax",99],["Magic dust",98],["Reindeer feed",98],["Navigation",100],["Cookie reserve",90],["Carrot supply",95]],
   messages: [
-    { from:"Santa Claus", subj:"Full House, Nice List Holds", time:"2:45 PM", unread:true,
-      body:"Team,\n\nI am looking at the file and I am smiling. The whole family is together and all three names are on the Nice List. That is the way I like it.\n\nA word from the boss. The list is not locked until the last minute. I have a pen and I am not afraid to use it. Anyone who stops helping, starts fighting or whines when asked to do something can slide to the Naughty List before the sleigh leaves.\n\nSo here is the plan. Help set up. Help serve. Help clean up. Be kind to the family and say thank you.\n\nThe sleigh is nearly loaded. Do not give me a reason to unload it.\n\nSanta" },
-    { from:"Mrs. Claus", subj:"Kitchen Helpers Wanted", time:"2:40 PM", unread:true,
-      body:"Dear Team,\n\nThe house is full, the food is out and there is a lot to do. Please remind the children that the best presents this time of year are a helping hand and a kind word.\n\nPassing plates, clearing the table and thanking the cooks all count. Santa is watching and so am I.\n\nWith love,\nMrs. C" },
-    { from:"Elf Bernie", subj:"Ninjitsu: Spotted Helping", time:"2:35 PM", unread:true,
-      body:"Boss, Ninjitsu is on the Nice List and I want her to stay there. I am watching for helping without being asked and a kind word for the family. So far, good. Clipboard is out.\n\nBernie" },
-    { from:"Elf Bonnie", subj:"Nuggie: Family Day Watch", time:"2:30 PM", unread:false,
-      body:"Boss, Nuggie is on the Nice List and doing well. I am watching for first-time listening and no complaining. Today is a day to shine. Report to follow.\n\nBonnie" },
-    { from:"Elf Baramicus", subj:"Brodonahue: Inside Voice, All Day", time:"2:25 PM", unread:false,
-      body:"Boss, Brodonahue is on the Nice List and the notice is lifted for now. All he has to do is keep the inside voice, listen the first time and help. Special Ops will be near him all afternoon.\n\nBaramicus" },
-    { from:"Head Elf Pepper", subj:"Sleigh Bay: Nearly Loaded", time:"2:20 PM", unread:false,
-      body:"Boss, the sleigh bay is nearly loaded. Gifts are wrapped and tagged. We only need the final word from you. No pressure, but the reindeer are very excited.\n\nPepper" },
-    { from:"Elf Pebbles", subj:"A Good Year to Finish", time:"2:15 PM", unread:false,
-      body:"Boss,\n\nIt has been an up and down year on the dashboard. The line went down and came back up many times. What matters is it keeps coming back up.\n\nA happy day with family is a good way to finish.\n\nPebbles" }
+    { from:"Santa Claus", subj:"Big Kids on Duty", time:"3:00 PM", unread:true,
+      body:"Team,\n\nI hear the whole crew is together. Cousins, aunts, uncles and everyone in between. That is a big, happy Christmas and I am delighted.\n\nHere is the job for the big kids. Look after the little ones. Include them. Share. Take turns. Be patient, even when it is hard. A big kid who looks after a little one is the best kind of nice there is.\n\nThe list is not closed. I still have the pen and the sleigh is not gone yet. Anyone who stops being kind, fights or ignores the adults can slide to the Naughty List before I leave.\n\nBig kids, show me what you are made of.\n\nSanta" },
+    { from:"Mrs. Claus", subj:"A Big Crowd, Big Hearts", time:"2:55 PM", unread:true,
+      body:"Dear Team,\n\nWhat a wonderful crowd. Please remind the children that it is a lot of people and a lot of noise and the little ones need a hand to feel safe and included.\n\nAnd a thank you to the aunts and uncles who made the trip. The cookie tin is full for everyone.\n\nWith love,\nMrs. C" },
+    { from:"Elf Bernie", subj:"Ninjitsu: Big Kid Duty", time:"2:50 PM", unread:true,
+      body:"Boss, Ninjitsu has big kid duty. Look after the little ones, include them and be patient. She is on the Nice List and the best way to stay there is to be the kind of big kid the little ones look up to. I will have eyes on her all afternoon.\n\nBernie" },
+    { from:"Elf Bonnie", subj:"Nuggie: Big Kid Duty", time:"2:45 PM", unread:false,
+      body:"Boss, Nuggie has big kid duty too. Take turns, share and watch out for the little ones. He is great when he puts his mind to it. I know he can be a hero today.\n\nBonnie" },
+    { from:"Elf Baramicus", subj:"Brodonahue: Best Behaviour", time:"2:40 PM", unread:false,
+      body:"Boss, Brodonahue is on his best behaviour. Listen to the big kids and the adults, use an inside voice and take turns. It is a big party and he is one of the little ones, so he gets to be looked after as long as he behaves.\n\nBaramicus" },
+    { from:"Head Elf Pepper", subj:"Sleigh Bay: Full and Humming", time:"2:35 PM", unread:false,
+      body:"Boss, the sleigh bay is full and humming. We have a lot of stops tonight and a lot of wrapped gifts for a big crowd. Waiting on your final word.\n\nPepper" },
+    { from:"Elf Pebbles", subj:"Kindness Is Catching", time:"2:30 PM", unread:false,
+      body:"Boss,\n\nKindness is catching. When a big kid helps a little one, the little one helps the next. That is how a house full of people becomes a happy one.\n\nPebbles" }
   ],
   pool: [
-    { from:"Santa Claus", subj:"Pen Is Out, For Now", body:"Team, the pen is on my desk. I hope to leave it there. Help someone today and the pen stays put.\n\nSanta" },
-    { from:"Mrs. Claus", subj:"Thank the Cooks", body:"Dear Team,\n\nPlease say thank you to everyone who cooked. It makes the food taste better and the Nice List more secure.\n\nMrs. C" },
-    { from:"Elf Bernie", subj:"Ninjitsu: Kind Words Noted", body:"Boss, I noted a kind word from Ninjitsu just now. Into the file it goes.\n\nBernie" },
-    { from:"Elf Bonnie", subj:"Nuggie: Helping Hand Noted", body:"Boss, Nuggie lent a hand just now. No one asked him. That is the Nice List way.\n\nBonnie" },
-    { from:"Elf Baramicus", subj:"Brodonahue: Ears On", body:"Boss, Brodonahue listened the first time. Special Ops gives a tiny salute.\n\nBaramicus" },
-    { from:"Head Elf Pepper", subj:"Gift Line: Ready", body:"Boss, every gift is wrapped, tagged and loaded. Ready when you are.\n\nPepper" },
+    { from:"Santa Claus", subj:"Little Ones Notice Everything", body:"Team, little ones copy the big kids. Every kind thing a big kid does gets copied three times. Make it count.\n\nSanta" },
+    { from:"Mrs. Claus", subj:"Include Everyone", body:"Dear Team,\n\nPlease make sure no child is left on the edge of the game. Everyone plays. Everyone gets a turn.\n\nMrs. C" },
+    { from:"Elf Bernie", subj:"Ninjitsu: Patient Moment Noted", body:"Boss, Ninjitsu was patient with a little one just now. Into the file it goes.\n\nBernie" },
+    { from:"Elf Bonnie", subj:"Nuggie: Sharing Noted", body:"Boss, Nuggie shared and took turns just now. Nobody asked him. That is a big kid move.\n\nBonnie" },
+    { from:"Elf Baramicus", subj:"Brodonahue: Inside Voice", body:"Boss, Brodonahue is keeping the inside voice in a very loud house. Special Ops is impressed.\n\nBaramicus" },
+    { from:"Head Elf Pepper", subj:"Gift Line: Loaded", body:"Boss, every gift is wrapped, tagged and loaded. Ready when you are.\n\nPepper" },
     { from:"Chief Reindeer Officer", subj:"Reindeer: Raring to Go", body:"Team, the reindeer have been stamping since lunch. Rudolph's nose is at full brightness. Awaiting the green light.\n\nRudolph out." },
-    { from:"Elf Baramicus", subj:"Porkie Report: Crumb Patrol", body:"Boss, Porkie the sausage dog is on crumb patrol and doing a splendid job. Full house means full floors.\n\nBaramicus" },
-    { from:"Elf Pebbles", subj:"Small Helps Add Up", body:"Boss, a passed plate, a cleared cup and a thank you. Small helps add up to a Nice List.\n\nPebbles" },
-    { from:"Santa Claus", subj:"Family Is the Best Present", body:"Team, remind them. Everyone being together is the best present of all. The rest is wrapping paper.\n\nSanta" }
+    { from:"Elf Baramicus", subj:"Porkie Report: Crowd Control", body:"Boss, Porkie the sausage dog is working the crowd. Many pats. Many biscuits. Zero complaints.\n\nBaramicus" },
+    { from:"Elf Pebbles", subj:"Tiny Kindnesses", body:"Boss, holding a hand, sharing a toy, a kind word. Tiny kindnesses win the Nice List.\n\nPebbles" },
+    { from:"Santa Claus", subj:"Thank the Grown-Ups", body:"Team, remind them to thank the aunts, uncles and everyone who cooked and travelled. A good thank you goes a long way with me.\n\nSanta" }
   ],
   ticker: [
-    "<b>SANTA:</b> All three on the Nice List. Pen still out. Help, be kind, stay nice.",
-    "<b>MRS. CLAUS:</b> Full house. Plates to pass and cooks to thank.",
-    "<b>ELF BERNIE:</b> Ninjitsu spotted helping. Clipboard out.",
-    "<b>ELF BONNIE:</b> Nuggie on watch. Listening and no complaining.",
-    "<b>ELF BARAMICUS:</b> Brodonahue notice lifted. Inside voice, all day.",
-    "<b>ELF PEBBLES:</b> A happy day with family is a good way to finish.",
+    "<b>SANTA:</b> Big kids look after little ones. The list is open until the sleigh leaves.",
+    "<b>MRS. CLAUS:</b> Big crowd, big hearts. Include everyone.",
+    "<b>ELF BERNIE:</b> Ninjitsu on big kid duty.",
+    "<b>ELF BONNIE:</b> Nuggie on big kid duty. Take turns and share.",
+    "<b>ELF BARAMICUS:</b> Brodonahue on best behaviour. Inside voice.",
+    "<b>ELF PEBBLES:</b> Kindness is catching.",
     "<b>WORKSHOP:</b> All gifts wrapped, tagged and loaded.",
-    "<b>SLEIGH:</b> Nearly loaded. Reindeer raring to go.",
-    "<b>NICE LIST DESK:</b> Everyone nice, for now. The list closes at the last minute.",
-    "<b>SECURITY:</b> Porkie the sausage dog on crumb patrol."
+    "<b>SLEIGH:</b> Full and humming. Reindeer raring to go.",
+    "<b>NICE LIST DESK:</b> Everyone nice, for now. The pen is out.",
+    "<b>SECURITY:</b> Porkie the sausage dog working the crowd."
   ]
 };
 
@@ -570,7 +570,7 @@ $('nice').innerHTML = CFG.kids.map((k,i)=>`
     <div class="idx"><div class="scale"><i class="mk" id="mk${i}"></i></div><div class="ends"><span>NAUGHTY</span><span>NICE</span></div>
       <div class="cal"><span style="display:flex;align-items:center;gap:6px"><i class="led ${k.watch?'amber':''}"></i> ON THE NICE LIST</span><b id="zn${i}" style="font-size:12px;letter-spacing:.08em">--</b></div></div>
   </div>
-  <div class="rc"><div class="h">Family day: help and be kind</div><ul class="obs up">${k.obs.map(o=>`<li>${o[0]}<span class="pt">+${o[1]}</span></li>`).join('')}</ul></div>
+  <div class="rc"><div class="h">Christmas celebration</div><ul class="obs up">${k.obs.map(o=>`<li>${o[0]}<span class="pt">+${o[1]}</span></li>`).join('')}</ul></div>
 </div>`).join('');
 const live=CFG.kids.map(()=>60);
 function swing(){
@@ -701,7 +701,7 @@ document.querySelectorAll('.col').forEach((col,ci)=>{
 });
 
 /* auto-refresh: if the server has a different BUILD than this page, reload with a fresh copy */
-const BUILD="24 DEC 14:37";
+const BUILD="24 DEC 14:50";
 $('build').textContent = BUILD;
 async function chkNew(){
   try{
